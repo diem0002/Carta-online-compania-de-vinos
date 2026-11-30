@@ -1909,7 +1909,7 @@
       "vino": "Estimulo blanc",
       "bodega": "BODEGA ANTIGAL",
       "precio": 3500,
-      "stock": -3,
+      "stock": -4,
       "barcode": "874390001622"
     },
     {
@@ -3605,7 +3605,7 @@
       "vino": "El Portillo - sauv. Blanc",
       "bodega": "BODEGA SALENTEIN",
       "precio": 5700,
-      "stock": 6,
+      "stock": 0,
       "barcode": "7798074864774"
     },
     {
@@ -4214,7 +4214,7 @@
       "bodega": "BODEGA VISTALBA",
       "precio": 28400,
       "stock": 0,
-      "barcode": ""
+      "barcode": "7798276561433"
     },
     {
       "id": 5394,
@@ -13946,6 +13946,13 @@
       "vendidos": 24
     },
     {
+      "id": 5332,
+      "vino": "El Portillo - sauv. Blanc",
+      "bodega": "BODEGA SALENTEIN",
+      "precio": 5700,
+      "vendidos": 20
+    },
+    {
       "id": 6695,
       "vino": "Distinto se nace",
       "bodega": "Huella pampa wines",
@@ -13965,14 +13972,7 @@
       "bodega": "BODEGA ZUCCARDI",
       "precio": 6700,
       "vendidos": 18
-    },
-    {
-      "id": 5262,
-      "vino": "Viña de Caroya Amabile x750",
-      "bodega": "BODEGA LA CAROYENSE",
-      "precio": 4600,
-      "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-11-30T13:49:06.217Z"
+  "lastUpdate": "2026-11-30T14:14:52.914Z"
 }
