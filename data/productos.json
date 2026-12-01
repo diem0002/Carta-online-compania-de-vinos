@@ -773,7 +773,7 @@
       "vino": "Kumquat aperit del litoal",
       "bodega": "APERITIVOS",
       "precio": 10100,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7798397970015"
     },
     {
@@ -6645,7 +6645,7 @@
       "vino": "Gancia S/Alc 6x473",
       "bodega": "CEO",
       "precio": 2100,
-      "stock": -72,
+      "stock": -78,
       "barcode": "7790950147926"
     },
     {
@@ -7957,7 +7957,7 @@
       "vino": "DAMAJUANA Crotta Marsala x 5 Lts",
       "bodega": "Crotta",
       "precio": 29000,
-      "stock": 6,
+      "stock": 5,
       "barcode": "7794068000449"
     },
     {
@@ -8029,7 +8029,7 @@
       "vino": "DAMAJUNA duret roble lacrado malbec",
       "bodega": "Crotta",
       "precio": 16000,
-      "stock": -61,
+      "stock": -62,
       "barcode": "1148547501013"
     },
     {
@@ -9597,7 +9597,7 @@
       "vino": "Speed x 250",
       "bodega": "GASEOSAS Y ENERGISANTES",
       "precio": 1900,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7798119220015"
     },
     {
@@ -12676,7 +12676,7 @@
       "id": 6331,
       "vino": "Coloso",
       "bodega": "Vicentin Family Wines",
-      "precio": 28600,
+      "precio": 29600,
       "stock": -5,
       "barcode": "7790843001328"
     },
@@ -12828,7 +12828,7 @@
       "id": 6348,
       "vino": "Sottano  - blend",
       "bodega": "Vicentin Family Wines",
-      "precio": 8500,
+      "precio": 8800,
       "stock": 0,
       "barcode": "7798127631322"
     },
@@ -12836,7 +12836,7 @@
       "id": 6349,
       "vino": "Sottano  - cabernet",
       "bodega": "Vicentin Family Wines",
-      "precio": 8500,
+      "precio": 8800,
       "stock": 0,
       "barcode": "7798127630042"
     },
@@ -12844,7 +12844,7 @@
       "id": 6350,
       "vino": "Sottano  - malbec",
       "bodega": "Vicentin Family Wines",
-      "precio": 8500,
+      "precio": 8800,
       "stock": -14,
       "barcode": "7798127630011"
     },
@@ -12852,7 +12852,7 @@
       "id": 6351,
       "vino": "Sottano -Torrontes",
       "bodega": "Vicentin Family Wines",
-      "precio": 8500,
+      "precio": 8800,
       "stock": 0,
       "barcode": ""
     },
@@ -12860,7 +12860,7 @@
       "id": 6352,
       "vino": "Sottano -Torrontes Dulce",
       "bodega": "Vicentin Family Wines",
-      "precio": 8500,
+      "precio": 8800,
       "stock": 0,
       "barcode": ""
     },
@@ -12876,7 +12876,7 @@
       "id": 6353,
       "vino": "Sottano Famiglia",
       "bodega": "Vicentin Family Wines",
-      "precio": 21900,
+      "precio": 22700,
       "stock": 0,
       "barcode": "7798127630837"
     },
@@ -12892,7 +12892,7 @@
       "id": 6355,
       "vino": "Sottano Organico",
       "bodega": "Vicentin Family Wines",
-      "precio": 8500,
+      "precio": 8800,
       "stock": -8,
       "barcode": ""
     },
@@ -12900,7 +12900,7 @@
       "id": 6356,
       "vino": "Sottano Reserva - blend",
       "bodega": "Vicentin Family Wines",
-      "precio": 13900,
+      "precio": 14500,
       "stock": 0,
       "barcode": "7798127630417"
     },
@@ -12908,7 +12908,7 @@
       "id": 6357,
       "vino": "Sottano Reserva - cabernet",
       "bodega": "Vicentin Family Wines",
-      "precio": 13900,
+      "precio": 14500,
       "stock": 0,
       "barcode": "7798127630165"
     },
@@ -12916,7 +12916,7 @@
       "id": 6358,
       "vino": "Sottano Reserva - malbec",
       "bodega": "Vicentin Family Wines",
-      "precio": 13900,
+      "precio": 14500,
       "stock": -2,
       "barcode": "7798127630134"
     },
@@ -13974,5 +13974,5 @@
       "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-12-01T15:52:41.745Z"
+  "lastUpdate": "2026-12-01T22:16:31.087Z"
 }
