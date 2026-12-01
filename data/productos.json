@@ -8137,14 +8137,6 @@
       "barcode": ""
     },
     {
-      "id": 6704,
-      "vino": "Doña Paula- single vineyard syrah",
-      "bodega": "Doña Paula ",
-      "precio": 0,
-      "stock": 12,
-      "barcode": ""
-    },
-    {
       "id": 5756,
       "vino": "Aceituna verde c/ carozo",
       "bodega": "ENCURTIDOS VANOLI",
@@ -12521,11 +12513,11 @@
       "barcode": "7798090164582"
     },
     {
-      "id": 6763,
-      "vino": "Doña Paula - Single vineyard Syrah (el cepillo)",
+      "id": 6704,
+      "vino": "Doña Paula - Single vineyard Syrah ( el cepillo)",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 13900,
-      "stock": 0,
+      "stock": 12,
       "barcode": "7798090164698"
     },
     {
@@ -12570,7 +12562,7 @@
     },
     {
       "id": 6319,
-      "vino": "Doña paula Smoked Red Blent",
+      "vino": "Doña paula Smoked Red Blend",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8200,
       "stock": 25,
@@ -13982,5 +13974,5 @@
       "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-12-01T13:23:52.202Z"
+  "lastUpdate": "2026-12-01T13:32:23.289Z"
 }
