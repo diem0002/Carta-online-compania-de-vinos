@@ -6333,7 +6333,7 @@
       "vino": "DV Cabernet Malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 16600,
-      "stock": 66,
+      "stock": 65,
       "barcode": "7794450090492"
     },
     {
@@ -9797,7 +9797,7 @@
       "vino": "Bombon full mani",
       "bodega": "Georgalos",
       "precio": 380,
-      "stock": -3,
+      "stock": -4,
       "barcode": "77969347"
     },
     {
@@ -10773,7 +10773,7 @@
       "vino": "Gaseosas Mocoreta Pomelo Rosado",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -30,
+      "stock": -32,
       "barcode": "7790036105956"
     },
     {
@@ -11357,7 +11357,7 @@
       "vino": "Emilia Coktail Lima",
       "bodega": "Nieto Senetiner",
       "precio": 8950,
-      "stock": 20,
+      "stock": 19,
       "barcode": "7790070109095"
     },
     {
@@ -12444,7 +12444,7 @@
       "id": 6305,
       "vino": "Doña Paula  - Cabernet",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 8400,
       "stock": 41,
       "barcode": "7798090160287"
     },
@@ -12452,7 +12452,7 @@
       "id": 6306,
       "vino": "Doña Paula  - Chardonay",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 8400,
       "stock": 17,
       "barcode": "7798090160072"
     },
@@ -12460,7 +12460,7 @@
       "id": 6307,
       "vino": "Doña Paula  - Malbec",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 8400,
       "stock": 58,
       "barcode": "7798090160065"
     },
@@ -12476,7 +12476,7 @@
       "id": 6309,
       "vino": "Doña Paula  - Riesling",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 13,
       "stock": 13,
       "barcode": "7798090162076"
     },
@@ -12484,7 +12484,7 @@
       "id": 6310,
       "vino": "Doña Paula  - Rose",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 8400,
       "stock": 32,
       "barcode": "7798090162595"
     },
@@ -12492,7 +12492,7 @@
       "id": 6311,
       "vino": "Doña Paula  - S.Blanc",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 8400,
       "stock": 2,
       "barcode": "7798090160935"
     },
@@ -12548,7 +12548,7 @@
       "id": 6317,
       "vino": "Doña Paula Black",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 8400,
       "stock": 30,
       "barcode": "7798090162212"
     },
@@ -12556,7 +12556,7 @@
       "id": 6318,
       "vino": "Doña Paula Blue",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 8400,
       "stock": 34,
       "barcode": "7798090163073"
     },
@@ -12564,7 +12564,7 @@
       "id": 6319,
       "vino": "Doña paula Smoked Red Blend",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 8200,
+      "precio": 8400,
       "stock": 25,
       "barcode": "7798090163400"
     },
@@ -12845,7 +12845,7 @@
       "vino": "Sottano  - malbec",
       "bodega": "Vicentin Family Wines",
       "precio": 8500,
-      "stock": -13,
+      "stock": -14,
       "barcode": "7798127630011"
     },
     {
@@ -13974,5 +13974,5 @@
       "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-12-01T13:32:23.289Z"
+  "lastUpdate": "2026-12-01T15:52:41.745Z"
 }
