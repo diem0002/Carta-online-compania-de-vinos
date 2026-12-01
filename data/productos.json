@@ -273,14 +273,6 @@
       "barcode": "7898953990140"
     },
     {
-      "id": 5907,
-      "vino": "Novecento extra brut espumante",
-      "bodega": " BODEGA ROBINO",
-      "precio": 7350,
-      "stock": 0,
-      "barcode": "7790717152026"
-    },
-    {
       "id": 6282,
       "vino": "Snack Arroz Asado",
       "bodega": "2 hermanos",
@@ -1045,7 +1037,7 @@
       "vino": "Agua Saborizada x1,5 mix frutal",
       "bodega": "BAGGIO",
       "precio": 1600,
-      "stock": 8,
+      "stock": 7,
       "barcode": "7790036001678"
     },
     {
@@ -1181,7 +1173,7 @@
       "vino": "Soda Fresh 2,25",
       "bodega": "BAGGIO",
       "precio": 1250,
-      "stock": -31,
+      "stock": -32,
       "barcode": "7790036975481"
     },
     {
@@ -2061,7 +2053,7 @@
       "vino": "Callia Varietales  - malbec",
       "bodega": "BODEGA CALLIA",
       "precio": 4250,
-      "stock": 32,
+      "stock": 26,
       "barcode": "7798108833462"
     },
     {
@@ -2645,7 +2637,7 @@
       "vino": "Saurus  - malbec",
       "bodega": "BODEGA FLIA SCHROEDER",
       "precio": 9150,
-      "stock": -10,
+      "stock": -14,
       "barcode": "7798116190311"
     },
     {
@@ -2797,7 +2789,7 @@
       "vino": "Intimo  malbec",
       "bodega": "BODEGA H.CANALE",
       "precio": 8500,
-      "stock": -9,
+      "stock": -11,
       "barcode": "7790805131216"
     },
     {
@@ -3239,6 +3231,14 @@
       "precio": 7350,
       "stock": 0,
       "barcode": "7790717001195"
+    },
+    {
+      "id": 5907,
+      "vino": "Novecento extra brut espumante",
+      "bodega": "BODEGA ROBINO",
+      "precio": 7350,
+      "stock": 0,
+      "barcode": "7790717152026"
     },
     {
       "id": 5293,
@@ -4661,7 +4661,7 @@
       "vino": "Branca x 750",
       "bodega": "BRANCA",
       "precio": 20700,
-      "stock": -26,
+      "stock": -27,
       "barcode": "7790290101602"
     },
     {
@@ -6645,7 +6645,7 @@
       "vino": "Gancia S/Alc 6x473",
       "bodega": "CEO",
       "precio": 2100,
-      "stock": -71,
+      "stock": -72,
       "barcode": "7790950147926"
     },
     {
@@ -6853,7 +6853,7 @@
       "vino": "Coca Cola 1,5",
       "bodega": "COCA COLA",
       "precio": 4800,
-      "stock": -53,
+      "stock": -55,
       "barcode": "7790895000430"
     },
     {
@@ -7349,7 +7349,7 @@
       "vino": "kaiserdom IPA",
       "bodega": "Cervezas Importadas latas",
       "precio": 7150,
-      "stock": -3,
+      "stock": -4,
       "barcode": "4004591039476"
     },
     {
@@ -10117,7 +10117,7 @@
       "vino": "Finca Gabriel dulce rosado",
       "bodega": "JORGE RUBIO",
       "precio": 6600,
-      "stock": -12,
+      "stock": -13,
       "barcode": "7798112630309"
     },
     {
@@ -10733,7 +10733,7 @@
       "vino": "Gaseosas Mocoreta Citrus",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -17,
+      "stock": -18,
       "barcode": "7790036976280"
     },
     {
@@ -10749,7 +10749,7 @@
       "vino": "Gaseosas Mocoreta Lima",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -36,
+      "stock": -38,
       "barcode": "7790036004600"
     },
     {
@@ -11213,7 +11213,7 @@
       "vino": "Benjamin Nieto x 375",
       "bodega": "Nieto Senetiner",
       "precio": 3600,
-      "stock": -8,
+      "stock": -9,
       "barcode": "7793440703800"
     },
     {
@@ -11573,7 +11573,7 @@
       "vino": "Nieto senetiner Malbec Pinot 0% ",
       "bodega": "Nieto Senetiner",
       "precio": 11400,
-      "stock": 63,
+      "stock": 57,
       "barcode": "7790070106919"
     },
     {
@@ -13261,7 +13261,7 @@
       "vino": "Johnnie Walker Black Label x 1Lt",
       "bodega": "WHISKYS IMPORTADOS",
       "precio": 75500,
-      "stock": 0,
+      "stock": -1,
       "barcode": "5000267023601"
     },
     {
@@ -13629,7 +13629,7 @@
       "vino": "saca corcho doble impulso",
       "bodega": "accesorios",
       "precio": 5100,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7795587004789"
     },
     {
@@ -13967,12 +13967,12 @@
       "vendidos": 18
     },
     {
-      "id": 5415,
-      "vino": "Santa Julia Chenin Dulce",
-      "bodega": "BODEGA ZUCCARDI",
-      "precio": 6700,
+      "id": 5262,
+      "vino": "Viña de Caroya Amabile x750",
+      "bodega": "BODEGA LA CAROYENSE",
+      "precio": 4600,
       "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-11-30T14:14:52.914Z"
+  "lastUpdate": "2026-12-01T12:37:23.797Z"
 }
