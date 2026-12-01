@@ -11469,7 +11469,7 @@
       "vino": "Nieto Senetier x 1 ( espumante) estuche",
       "bodega": "Nieto Senetiner",
       "precio": 16200,
-      "stock": 0,
+      "stock": 24,
       "barcode": ""
     },
     {
@@ -12519,6 +12519,14 @@
       "precio": 8400,
       "stock": 31,
       "barcode": "7798090164582"
+    },
+    {
+      "id": 6763,
+      "vino": "Doña Paula - Single vineyard Syrah (el cepillo)",
+      "bodega": "VIÑA DOÑA PAULA",
+      "precio": 13900,
+      "stock": 0,
+      "barcode": "7798090164698"
     },
     {
       "id": 6314,
@@ -13974,5 +13982,5 @@
       "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-12-01T12:37:23.797Z"
+  "lastUpdate": "2026-12-01T13:23:52.202Z"
 }
