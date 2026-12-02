@@ -1292,7 +1292,7 @@
       "id": 6670,
       "vino": "El Jimador Tequila blanco",
       "bodega": "BEBIDAS FUERTES",
-      "precio": 30100,
+      "precio": 40300,
       "stock": 0,
       "barcode": "7501145268100"
     },
@@ -13196,7 +13196,7 @@
       "id": 6668,
       "vino": "Jack Daniels GENTELMAN",
       "bodega": "WHISKYS IMPORTADOS",
-      "precio": 56950,
+      "precio": 75900,
       "stock": -1,
       "barcode": "5099873038758"
     },
@@ -13990,5 +13990,5 @@
       "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-12-02T14:57:12.145Z"
+  "lastUpdate": "2026-12-02T15:24:35.111Z"
 }
