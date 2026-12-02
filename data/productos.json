@@ -1,6 +1,22 @@
 {
   "catalogo": [
     {
+      "id": 6764,
+      "vino": "Estuche x3 Cerveza Corona + cerveza",
+      "bodega": "Promos",
+      "precio": 45000,
+      "stock": 0,
+      "barcode": ""
+    },
+    {
+      "id": 6765,
+      "vino": "Estuche x3 Cerveza Patagonia + cerveza",
+      "bodega": "Promos",
+      "precio": 46000,
+      "stock": 0,
+      "barcode": ""
+    },
+    {
       "id": 6523,
       "vino": "Promo Amigo",
       "bodega": "Promos",
@@ -1013,7 +1029,7 @@
       "vino": "Agua Saborizada x1,5 limone",
       "bodega": "BAGGIO",
       "precio": 1600,
-      "stock": -9,
+      "stock": -11,
       "barcode": "7790036008974"
     },
     {
@@ -1173,7 +1189,7 @@
       "vino": "Soda Fresh 2,25",
       "bodega": "BAGGIO",
       "precio": 1250,
-      "stock": -32,
+      "stock": -33,
       "barcode": "7790036975481"
     },
     {
@@ -2613,7 +2629,7 @@
       "vino": "Deseado Rose espumante dulce",
       "bodega": "BODEGA FLIA SCHROEDER",
       "precio": 10500,
-      "stock": -4,
+      "stock": -10,
       "barcode": "7798116191486"
     },
     {
@@ -2621,7 +2637,7 @@
       "vino": "Deseado blanco espumante dulce",
       "bodega": "BODEGA FLIA SCHROEDER",
       "precio": 10500,
-      "stock": -3,
+      "stock": -9,
       "barcode": "7798116190519"
     },
     {
@@ -2637,7 +2653,7 @@
       "vino": "Saurus  - malbec",
       "bodega": "BODEGA FLIA SCHROEDER",
       "precio": 9150,
-      "stock": -14,
+      "stock": -15,
       "barcode": "7798116190311"
     },
     {
@@ -5533,7 +5549,7 @@
       "vino": "Las Perdices bag in box x3L",
       "bodega": "Bodega Las Perdices",
       "precio": 25700,
-      "stock": 12,
+      "stock": 9,
       "barcode": "7798123970616"
     },
     {
@@ -5573,7 +5589,7 @@
       "vino": "Las perdices PARTRIDGE red blend",
       "bodega": "Bodega Las Perdices",
       "precio": 6000,
-      "stock": 6,
+      "stock": 5,
       "barcode": "7798123972115"
     },
     {
@@ -6660,7 +6676,7 @@
       "id": 5639,
       "vino": "Cigarro CafeCreme amarillo Original (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 0,
       "barcode": "8720400000210"
     },
@@ -6668,7 +6684,7 @@
       "id": 5640,
       "vino": "Cigarro CafeCreme bege vainilla (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 0,
       "barcode": ""
     },
@@ -6676,7 +6692,7 @@
       "id": 5641,
       "vino": "Cigarro CafeCreme blue suave (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 50,
       "barcode": ""
     },
@@ -6684,7 +6700,7 @@
       "id": 5642,
       "vino": "Cigarro CafeCreme brown café (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 48,
       "barcode": "8720400252589"
     },
@@ -6692,7 +6708,7 @@
       "id": 5643,
       "vino": "Cigarro CafeCreme red aromatico (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 47,
       "barcode": "8720400083572"
     },
@@ -6713,16 +6729,8 @@
       "barcode": ""
     },
     {
-      "id": 5646,
-      "vino": "Cigarro Candelight corona fran de miranda(azul dinamarca)",
-      "bodega": "CIGARROS",
-      "precio": 6000,
-      "stock": 8,
-      "barcode": ""
-    },
-    {
       "id": 6700,
-      "vino": "Cigarro Candelight corona sumatra",
+      "vino": "Cigarro Candelight corona sumatra (caja madera)",
       "bodega": "CIGARROS",
       "precio": 4500,
       "stock": 25,
@@ -6732,7 +6740,7 @@
       "id": 5647,
       "vino": "Cigarro Pacific (belgica)",
       "bodega": "CIGARROS",
-      "precio": 1000,
+      "precio": 1100,
       "stock": 0,
       "barcode": ""
     },
@@ -6740,7 +6748,7 @@
       "id": 5648,
       "vino": "Cigarro Panter blue (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 0,
       "barcode": "8720400551859"
     },
@@ -6748,7 +6756,7 @@
       "id": 5649,
       "vino": "Cigarro Panter desert (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 0,
       "barcode": "8720400552153"
     },
@@ -6756,7 +6764,7 @@
       "id": 5650,
       "vino": "Cigarro Panter red (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 0,
       "barcode": "8720400552009"
     },
@@ -6764,7 +6772,7 @@
       "id": 5651,
       "vino": "Cigarro Panter small (holanda)",
       "bodega": "CIGARROS",
-      "precio": 13750,
+      "precio": 13800,
       "stock": 0,
       "barcode": "8720400552276"
     },
@@ -6772,7 +6780,7 @@
       "id": 5652,
       "vino": "Cigarro Principe corona  cherry (dominicano)",
       "bodega": "CIGARROS",
-      "precio": 5000,
+      "precio": 5100,
       "stock": 10,
       "barcode": ""
     },
@@ -6780,7 +6788,7 @@
       "id": 6697,
       "vino": "Cigarro Principe corona Natural (dominicano)",
       "bodega": "CIGARROS",
-      "precio": 5000,
+      "precio": 5100,
       "stock": 10,
       "barcode": ""
     },
@@ -6788,7 +6796,7 @@
       "id": 5653,
       "vino": "Cigarro Principe corona Ron (dominicano)",
       "bodega": "CIGARROS",
-      "precio": 3750,
+      "precio": 5100,
       "stock": 0,
       "barcode": ""
     },
@@ -6796,7 +6804,7 @@
       "id": 5654,
       "vino": "Cigarro Principe corona chocolate (dominicano)",
       "bodega": "CIGARROS",
-      "precio": 3750,
+      "precio": 5100,
       "stock": 0,
       "barcode": ""
     },
@@ -6804,7 +6812,7 @@
       "id": 5655,
       "vino": "Cigarro Principe corona vainilla (dominicano)",
       "bodega": "CIGARROS",
-      "precio": 3750,
+      "precio": 5100,
       "stock": 0,
       "barcode": ""
     },
@@ -6817,10 +6825,18 @@
       "barcode": ""
     },
     {
+      "id": 5646,
+      "vino": "Cigarro corona fran de miranda(azul dinamarca)",
+      "bodega": "CIGARROS",
+      "precio": 6800,
+      "stock": 8,
+      "barcode": ""
+    },
+    {
       "id": 6698,
       "vino": "Phillies Blunt Chocolate",
       "bodega": "CIGARROS",
-      "precio": 3450,
+      "precio": 17900,
       "stock": 10,
       "barcode": ""
     },
@@ -6828,7 +6844,7 @@
       "id": 6699,
       "vino": "Phillies Blunt Vainilla",
       "bodega": "CIGARROS",
-      "precio": 3450,
+      "precio": 17900,
       "stock": 10,
       "barcode": ""
     },
@@ -6877,7 +6893,7 @@
       "vino": "Coca Cola Retornable",
       "bodega": "COCA COLA",
       "precio": 4450,
-      "stock": 38,
+      "stock": 36,
       "barcode": "7790895000218"
     },
     {
@@ -6893,7 +6909,7 @@
       "vino": "Coca Cola lata x220",
       "bodega": "COCA COLA",
       "precio": 1150,
-      "stock": -4,
+      "stock": -5,
       "barcode": "7790895642081"
     },
     {
@@ -6909,7 +6925,7 @@
       "vino": "Coca Cola vidrio",
       "bodega": "COCA COLA",
       "precio": 3300,
-      "stock": -8,
+      "stock": -9,
       "barcode": "7790895005374"
     },
     {
@@ -7461,7 +7477,7 @@
       "vino": "Corona x 710",
       "bodega": "Cervezas Nacionales latas",
       "precio": 6500,
-      "stock": 6,
+      "stock": 5,
       "barcode": "7792798003716"
     },
     {
@@ -7701,7 +7717,7 @@
       "vino": "Santa fe 1L",
       "bodega": "Cervezas Nacionales latas",
       "precio": 4500,
-      "stock": -6,
+      "stock": -9,
       "barcode": "7793147573744"
     },
     {
@@ -7773,7 +7789,7 @@
       "vino": "Warsteiner 1L",
       "bodega": "Cervezas Nacionales latas",
       "precio": 5750,
-      "stock": -9,
+      "stock": -11,
       "barcode": "7793147570989"
     },
     {
@@ -9429,7 +9445,7 @@
       "vino": "mani 200g",
       "bodega": "FRUTOS SECOS",
       "precio": 2200,
-      "stock": -23,
+      "stock": -26,
       "barcode": "66"
     },
     {
@@ -9581,7 +9597,7 @@
       "vino": "Pandulce Fruticolor con fruta",
       "bodega": "Fruticolor",
       "precio": 2700,
-      "stock": 1,
+      "stock": 0,
       "barcode": "7791708001842"
     },
     {
@@ -10741,7 +10757,7 @@
       "vino": "Gaseosas Mocoreta Lima",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -38,
+      "stock": -39,
       "barcode": "7790036004600"
     },
     {
@@ -12132,7 +12148,7 @@
       "id": 6737,
       "vino": "Achalay Virginia",
       "bodega": "Todo Puros",
-      "precio": 5900,
+      "precio": 6100,
       "stock": 0,
       "barcode": "7798096700234"
     },
@@ -12140,7 +12156,7 @@
       "id": 6732,
       "vino": "Cross Road  bright virginia",
       "bodega": "Todo Puros",
-      "precio": 5800,
+      "precio": 6200,
       "stock": 0,
       "barcode": "717379974442"
     },
@@ -12148,7 +12164,7 @@
       "id": 6731,
       "vino": "Cross Road virginia",
       "bodega": "Todo Puros",
-      "precio": 5800,
+      "precio": 6200,
       "stock": 0,
       "barcode": "717379974374"
     },
@@ -12156,7 +12172,7 @@
       "id": 6736,
       "vino": "Cuatro leguas",
       "bodega": "Todo Puros",
-      "precio": 8800,
+      "precio": 9100,
       "stock": 0,
       "barcode": "7798088272220"
     },
@@ -12164,7 +12180,7 @@
       "id": 6723,
       "vino": "Encendedor magiclic Solid",
       "bodega": "Todo Puros",
-      "precio": 8500,
+      "precio": 8800,
       "stock": 0,
       "barcode": "6954220700520"
     },
@@ -12172,7 +12188,7 @@
       "id": 6724,
       "vino": "Encendedor magiclic charman",
       "bodega": "Todo Puros",
-      "precio": 8500,
+      "precio": 8800,
       "stock": 0,
       "barcode": "6954220704528"
     },
@@ -12180,7 +12196,7 @@
       "id": 6749,
       "vino": "Encendedor magiclic mini torch colores ",
       "bodega": "Todo Puros",
-      "precio": 3700,
+      "precio": 3800,
       "stock": -1,
       "barcode": "7798598000016"
     },
@@ -12188,15 +12204,15 @@
       "id": 6747,
       "vino": "Encendedor magiclic mini torch convinado",
       "bodega": "Todo Puros",
-      "precio": 3700,
+      "precio": 3800,
       "stock": -2,
       "barcode": "7798598000023"
     },
     {
       "id": 6750,
-      "vino": "Encendedor magiclic mini torch metalico",
+      "vino": "Encendedor magiclic mini torch metalico (shinny)",
       "bodega": "Todo Puros",
-      "precio": 3700,
+      "precio": 3800,
       "stock": -2,
       "barcode": "7798598000030"
     },
@@ -12204,7 +12220,7 @@
       "id": 6748,
       "vino": "Encendedor magiclic neon",
       "bodega": "Todo Puros",
-      "precio": 8500,
+      "precio": 8800,
       "stock": 0,
       "barcode": "6954220700650"
     },
@@ -12212,7 +12228,7 @@
       "id": 6722,
       "vino": "Encendedor magiclic serpiente",
       "bodega": "Todo Puros",
-      "precio": 8500,
+      "precio": 8800,
       "stock": 0,
       "barcode": "6954220703521"
     },
@@ -12220,7 +12236,7 @@
       "id": 6729,
       "vino": "Filtros  slim",
       "bodega": "Todo Puros",
-      "precio": 1400,
+      "precio": 2200,
       "stock": -1,
       "barcode": "4002604034760"
     },
@@ -12228,7 +12244,7 @@
       "id": 6728,
       "vino": "Filtros Extra slim",
       "bodega": "Todo Puros",
-      "precio": 2100,
+      "precio": 2200,
       "stock": 0,
       "barcode": "4002604064767"
     },
@@ -12236,7 +12252,7 @@
       "id": 6730,
       "vino": "Las Hojas natural",
       "bodega": "Todo Puros",
-      "precio": 8400,
+      "precio": 8700,
       "stock": 0,
       "barcode": "7798096700104"
     },
@@ -12244,7 +12260,7 @@
       "id": 6745,
       "vino": "Mac Bren Choice cool mint",
       "bodega": "Todo Puros",
-      "precio": 9200,
+      "precio": 10500,
       "stock": 0,
       "barcode": "5707294310109"
     },
@@ -12252,7 +12268,7 @@
       "id": 6744,
       "vino": "Mac Bren Choice vainilla",
       "bodega": "Todo Puros",
-      "precio": 9200,
+      "precio": 10500,
       "stock": -1,
       "barcode": "5707294309745"
     },
@@ -12268,7 +12284,7 @@
       "id": 6721,
       "vino": "Papel Celulosa",
       "bodega": "Todo Puros",
-      "precio": 800,
+      "precio": 900,
       "stock": -2,
       "barcode": "7798297917868"
     },
@@ -12324,7 +12340,7 @@
       "id": 6740,
       "vino": "Tabaco de pipa chocolate",
       "bodega": "Todo Puros",
-      "precio": 5300,
+      "precio": 5700,
       "stock": 0,
       "barcode": ""
     },
@@ -12332,7 +12348,7 @@
       "id": 6751,
       "vino": "Tabaco de pipa natural",
       "bodega": "Todo Puros",
-      "precio": 5300,
+      "precio": 5700,
       "stock": 0,
       "barcode": ""
     },
@@ -12340,7 +12356,7 @@
       "id": 6739,
       "vino": "Tabaco de pipa vainilla",
       "bodega": "Todo Puros",
-      "precio": 5300,
+      "precio": 5700,
       "stock": 0,
       "barcode": ""
     },
@@ -12348,7 +12364,7 @@
       "id": 6743,
       "vino": "Van Hassen nativo",
       "bodega": "Todo Puros",
-      "precio": 8700,
+      "precio": 9000,
       "stock": 0,
       "barcode": "7798205440136"
     },
@@ -12356,7 +12372,7 @@
       "id": 6742,
       "vino": "Van Hassen original sin aditi",
       "bodega": "Todo Puros",
-      "precio": 8700,
+      "precio": 9000,
       "stock": 0,
       "barcode": "7798205440013"
     },
@@ -12364,7 +12380,7 @@
       "id": 6741,
       "vino": "Van Hassen vainilla",
       "bodega": "Todo Puros",
-      "precio": 8700,
+      "precio": 9000,
       "stock": 0,
       "barcode": "7798205440617"
     },
@@ -12372,7 +12388,7 @@
       "id": 6735,
       "vino": "Van Kiff chocolate",
       "bodega": "Todo Puros",
-      "precio": 8100,
+      "precio": 8700,
       "stock": 0,
       "barcode": "7798100200354"
     },
@@ -12380,7 +12396,7 @@
       "id": 6733,
       "vino": "Van Kiff natural",
       "bodega": "Todo Puros",
-      "precio": 8100,
+      "precio": 8700,
       "stock": 0,
       "barcode": "7798100200330"
     },
@@ -12388,7 +12404,7 @@
       "id": 6734,
       "vino": "Van Kiff vainilla",
       "bodega": "Todo Puros",
-      "precio": 8100,
+      "precio": 8700,
       "stock": 0,
       "barcode": "7798100200361"
     },
@@ -12677,7 +12693,7 @@
       "vino": "Coloso",
       "bodega": "Vicentin Family Wines",
       "precio": 29600,
-      "stock": -5,
+      "stock": -6,
       "barcode": "7790843001328"
     },
     {
@@ -13749,7 +13765,7 @@
       "vino": "Bolsas Friselina manija 40x45",
       "bodega": "bolsas",
       "precio": 1100,
-      "stock": -2,
+      "stock": -3,
       "barcode": ""
     },
     {
@@ -13797,7 +13813,7 @@
       "vino": "copa dublin",
       "bodega": "cristaleria",
       "precio": 3500,
-      "stock": 0,
+      "stock": -2,
       "barcode": "7891155042600"
     },
     {
@@ -13924,7 +13940,7 @@
       "id": 6738,
       "vino": "Tabaco de pipa cherry",
       "bodega": "todo Puros",
-      "precio": 5300,
+      "precio": 5700,
       "stock": 0,
       "barcode": ""
     },
@@ -13974,5 +13990,5 @@
       "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-12-01T22:16:31.087Z"
+  "lastUpdate": "2026-12-02T14:45:25.620Z"
 }
