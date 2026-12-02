@@ -5605,7 +5605,7 @@
       "vino": "Foster Altepes",
       "bodega": "Bodega Lorca",
       "precio": 18700,
-      "stock": 18,
+      "stock": 12,
       "barcode": "7798103165711"
     },
     {
@@ -12492,7 +12492,7 @@
       "id": 6309,
       "vino": "Doña Paula  - Riesling",
       "bodega": "VIÑA DOÑA PAULA",
-      "precio": 13,
+      "precio": 13900,
       "stock": 13,
       "barcode": "7798090162076"
     },
@@ -13990,5 +13990,5 @@
       "vendidos": 18
     }
   ],
-  "lastUpdate": "2026-12-02T14:45:25.620Z"
+  "lastUpdate": "2026-12-02T14:57:12.145Z"
 }
