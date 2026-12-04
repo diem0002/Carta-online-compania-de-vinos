@@ -2916,7 +2916,7 @@
       "id": 5264,
       "vino": "San Felipe Roble",
       "bodega": "BODEGA LA RURAL",
-      "precio": 6250,
+      "precio": 6400,
       "stock": -1,
       "barcode": "7790577002424"
     },
@@ -2924,7 +2924,7 @@
       "id": 5265,
       "vino": "San Felipe rojo (caramaniola)",
       "bodega": "BODEGA LA RURAL",
-      "precio": 5850,
+      "precio": 5900,
       "stock": 0,
       "barcode": "7790577000024"
     },
@@ -2932,7 +2932,7 @@
       "id": 5266,
       "vino": "San Felipe voleta (caramaniola)",
       "bodega": "BODEGA LA RURAL",
-      "precio": 5850,
+      "precio": 5900,
       "stock": 0,
       "barcode": "7790577001571"
     },
@@ -2940,7 +2940,7 @@
       "id": 5267,
       "vino": "San Felipe x 375",
       "bodega": "BODEGA LA RURAL",
-      "precio": 3700,
+      "precio": 3900,
       "stock": 0,
       "barcode": "7790577000048"
     },
@@ -3372,7 +3372,7 @@
       "id": 5305,
       "vino": "Rutini Cabernet / Malbec Est x 1 Bot",
       "bodega": "BODEGA RUTINI",
-      "precio": 30000,
+      "precio": 31100,
       "stock": 10,
       "barcode": "7790577001670"
     },
@@ -3420,7 +3420,7 @@
       "id": 5311,
       "vino": "Trumpeter  - cabernet",
       "bodega": "BODEGA RUTINI",
-      "precio": 10300,
+      "precio": 10700,
       "stock": 25,
       "barcode": "7790577002141"
     },
@@ -3428,7 +3428,7 @@
       "id": 5312,
       "vino": "Trumpeter  - cabernet franc",
       "bodega": "BODEGA RUTINI",
-      "precio": 10300,
+      "precio": 10700,
       "stock": 40,
       "barcode": "7790577044837"
     },
@@ -3436,7 +3436,7 @@
       "id": 5313,
       "vino": "Trumpeter  - chardonay",
       "bodega": "BODEGA RUTINI",
-      "precio": 10300,
+      "precio": 10700,
       "stock": 34,
       "barcode": "7790577002189"
     },
@@ -3444,7 +3444,7 @@
       "id": 5314,
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
-      "precio": 10300,
+      "precio": 10700,
       "stock": 3,
       "barcode": "7790577002165"
     },
@@ -3460,7 +3460,7 @@
       "id": 5316,
       "vino": "Trumpeter Reserva  - cabernet",
       "bodega": "BODEGA RUTINI",
-      "precio": 13400,
+      "precio": 13800,
       "stock": 15,
       "barcode": "7790577041515"
     },
@@ -3468,7 +3468,7 @@
       "id": 5317,
       "vino": "Trumpeter Reserva  - malbec",
       "bodega": "BODEGA RUTINI",
-      "precio": 13400,
+      "precio": 13800,
       "stock": -14,
       "barcode": "7790577041553"
     },
@@ -3476,7 +3476,7 @@
       "id": 5318,
       "vino": "Trumpeter Reserva -  Rosado",
       "bodega": "BODEGA RUTINI",
-      "precio": 13400,
+      "precio": 13800,
       "stock": 9,
       "barcode": "7790577040983"
     },
@@ -3484,7 +3484,7 @@
       "id": 5319,
       "vino": "Trumpeter Reserva - doux blanco",
       "bodega": "BODEGA RUTINI",
-      "precio": 13400,
+      "precio": 13800,
       "stock": 11,
       "barcode": "7790577042802"
     },
@@ -3492,7 +3492,7 @@
       "id": 5919,
       "vino": "Trumpeter brut nature",
       "bodega": "BODEGA RUTINI",
-      "precio": 14500,
+      "precio": 14900,
       "stock": 11,
       "barcode": "7790577040020"
     },
@@ -3500,7 +3500,7 @@
       "id": 5920,
       "vino": "Trumpeter brut rose",
       "bodega": "BODEGA RUTINI",
-      "precio": 13400,
+      "precio": 13900,
       "stock": 10,
       "barcode": "7790577039369"
     },
@@ -3508,7 +3508,7 @@
       "id": 5320,
       "vino": "Trumpeter estuche x 1",
       "bodega": "BODEGA RUTINI",
-      "precio": 14100,
+      "precio": 15000,
       "stock": 21,
       "barcode": "7790577006903"
     },
@@ -3516,7 +3516,7 @@
       "id": 5321,
       "vino": "Trumpeter estuche x 2",
       "bodega": "BODEGA RUTINI",
-      "precio": 27100,
+      "precio": 28900,
       "stock": 11,
       "barcode": "7790577003889"
     },
@@ -3524,7 +3524,7 @@
       "id": 5921,
       "vino": "Trumpeter extra brut",
       "bodega": "BODEGA RUTINI",
-      "precio": 12700,
+      "precio": 13100,
       "stock": 16,
       "barcode": "7790577004299"
     },
@@ -3532,7 +3532,7 @@
       "id": 5814,
       "vino": "Trumpeter reserva estuche x1",
       "bodega": "BODEGA RUTINI",
-      "precio": 21300,
+      "precio": 22700,
       "stock": 2,
       "barcode": "7790577041577"
     },
@@ -3540,7 +3540,7 @@
       "id": 5322,
       "vino": "Trumpeter x 375",
       "bodega": "BODEGA RUTINI",
-      "precio": 6500,
+      "precio": 6700,
       "stock": 40,
       "barcode": "7790577040921"
     },
@@ -4525,7 +4525,7 @@
       "vino": "Zucardi Q Estuche x1",
       "bodega": "BODEGA ZUCCARDI",
       "precio": 24650,
-      "stock": 24,
+      "stock": 23,
       "barcode": "758730009083"
     },
     {
@@ -7645,7 +7645,7 @@
       "vino": "Miller x 473",
       "bodega": "Cervezas Nacionales latas",
       "precio": 3000,
-      "stock": -25,
+      "stock": -31,
       "barcode": "7793147573386"
     },
     {
@@ -7853,7 +7853,7 @@
       "vino": "Colon Blanco dulce",
       "bodega": "Colon",
       "precio": 7700,
-      "stock": 22,
+      "stock": 21,
       "barcode": "7790168903895"
     },
     {
@@ -8029,7 +8029,7 @@
       "vino": "DAMAJUANA Crotta x 5Lts Tinto",
       "bodega": "Crotta",
       "precio": 13100,
-      "stock": 32,
+      "stock": 31,
       "barcode": "7794068000012"
     },
     {
@@ -9221,7 +9221,7 @@
       "vino": "Finca Las Moras malbec",
       "bodega": "FINCA LAS MORAS",
       "precio": 4950,
-      "stock": 27,
+      "stock": 26,
       "barcode": "7790240128598"
     },
     {
@@ -10701,7 +10701,7 @@
       "vino": "El cazador",
       "bodega": "MASCOTA",
       "precio": 5700,
-      "stock": 14,
+      "stock": 13,
       "barcode": "7790762754107"
     },
     {
@@ -10852,7 +10852,7 @@
       "id": 5776,
       "vino": "Cordero  espumante dulce espumante dulce",
       "bodega": "Mosquita muerta",
-      "precio": 7800,
+      "precio": 8500,
       "stock": -2,
       "barcode": "7798353192246"
     },
@@ -10860,7 +10860,7 @@
       "id": 5881,
       "vino": "Cordero extra brut  espumante",
       "bodega": "Mosquita muerta",
-      "precio": 7800,
+      "precio": 8500,
       "stock": -2,
       "barcode": "7798353195056"
     },
@@ -12477,7 +12477,7 @@
       "vino": "Doña Paula  - Malbec",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8400,
-      "stock": 58,
+      "stock": 57,
       "barcode": "7798090160065"
     },
     {
@@ -13925,7 +13925,7 @@
       "vino": "Motomandado",
       "bodega": "servicios",
       "precio": 3000,
-      "stock": -10,
+      "stock": -11,
       "barcode": "31"
     },
     {
@@ -13941,7 +13941,7 @@
       "vino": "vinos para cocinar",
       "bodega": "vinos para cocinar",
       "precio": 2000,
-      "stock": 548,
+      "stock": 547,
       "barcode": ""
     }
   ],
@@ -13950,7 +13950,7 @@
       "id": 5314,
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
-      "precio": 10300,
+      "precio": 10700,
       "vendidos": 24
     },
     {
@@ -13982,5 +13982,5 @@
       "vendidos": 16
     }
   ],
-  "lastUpdate": "2026-12-04T00:12:22.027Z"
+  "lastUpdate": "2026-12-04T14:24:12.794Z"
 }
