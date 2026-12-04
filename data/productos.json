@@ -8652,7 +8652,7 @@
       "id": 6105,
       "vino": "Jeez El Abuelo",
       "bodega": "El abuelo",
-      "precio": 6800,
+      "precio": 7400,
       "stock": 2,
       "barcode": "7790119000031"
     },
@@ -8660,7 +8660,7 @@
       "id": 6133,
       "vino": "Marsalla El Abuelo",
       "bodega": "El abuelo",
-      "precio": 7100,
+      "precio": 7400,
       "stock": 18,
       "barcode": "7790119010528"
     },
@@ -8668,7 +8668,7 @@
       "id": 6136,
       "vino": "Oporto El Abuelo",
       "bodega": "El abuelo",
-      "precio": 6800,
+      "precio": 7400,
       "stock": 2,
       "barcode": "7790119010511"
     },
@@ -13982,5 +13982,5 @@
       "vendidos": 16
     }
   ],
-  "lastUpdate": "2026-12-04T14:24:12.794Z"
+  "lastUpdate": "2026-12-04T14:36:57.655Z"
 }
