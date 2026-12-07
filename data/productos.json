@@ -6501,7 +6501,7 @@
       "vino": "Nicasia malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 10600,
-      "stock": 26,
+      "stock": 12,
       "barcode": "7794450000149"
     },
     {
@@ -11501,7 +11501,7 @@
       "vino": "Nieto Senetiner B.Nat  espumante",
       "bodega": "Nieto Senetiner",
       "precio": 13800,
-      "stock": 0,
+      "stock": 18,
       "barcode": "7790070761026"
     },
     {
@@ -13998,5 +13998,5 @@
       "vendidos": 17
     }
   ],
-  "lastUpdate": "2026-12-07T14:38:23.546Z"
+  "lastUpdate": "2026-12-07T14:43:02.552Z"
 }
