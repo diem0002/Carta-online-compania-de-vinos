@@ -597,7 +597,7 @@
       "vino": "Etchart Privado  Torrontes",
       "bodega": "ALLIED DOMECQ S.A",
       "precio": 6050,
-      "stock": 6,
+      "stock": 30,
       "barcode": "7790093132728"
     },
     {
@@ -3561,6 +3561,14 @@
       "barcode": ""
     },
     {
+      "id": 6766,
+      "vino": "Contra cara chardonay",
+      "bodega": "BODEGA SALENTEIN",
+      "precio": 7000,
+      "stock": 0,
+      "barcode": "7798108833424"
+    },
+    {
       "id": 5325,
       "vino": "Contra cara malbec",
       "bodega": "BODEGA SALENTEIN",
@@ -4756,7 +4764,7 @@
       "id": 5446,
       "vino": "Ruca Malen  - Chardonnay",
       "bodega": "Bodega  Ruca Malen",
-      "precio": 7950,
+      "precio": 9000,
       "stock": 0,
       "barcode": "7798090852663"
     },
@@ -4772,7 +4780,7 @@
       "id": 5448,
       "vino": "Ruca Malen  - cabernet",
       "bodega": "Bodega  Ruca Malen",
-      "precio": 7950,
+      "precio": 9000,
       "stock": -1,
       "barcode": "7798090852670"
     },
@@ -4780,7 +4788,7 @@
       "id": 5449,
       "vino": "Ruca Malen  - malbec",
       "bodega": "Bodega  Ruca Malen",
-      "precio": 7950,
+      "precio": 9000,
       "stock": -2,
       "barcode": "7790070651068"
     },
@@ -5253,8 +5261,8 @@
       "vino": "ventus  - blanco",
       "bodega": "Bodega Fin del mundo",
       "precio": 3300,
-      "stock": 0,
-      "barcode": ""
+      "stock": -1,
+      "barcode": "7798099594823"
     },
     {
       "id": 5496,
@@ -5279,6 +5287,14 @@
       "precio": 1180,
       "stock": 0,
       "barcode": ""
+    },
+    {
+      "id": 6767,
+      "vino": "Altas Cumbres Torrontes",
+      "bodega": "Bodega Lagarde",
+      "precio": 7000,
+      "stock": 0,
+      "barcode": "7792756000665"
     },
     {
       "id": 5498,
@@ -5573,7 +5589,7 @@
       "vino": "Las perdices PARTRIDGE  Malbec",
       "bodega": "Bodega Las Perdices",
       "precio": 6000,
-      "stock": 33,
+      "stock": 32,
       "barcode": "7798123971309"
     },
     {
@@ -5980,7 +5996,7 @@
       "id": 5580,
       "vino": "Bramare cuyo",
       "bodega": "Bodega Viñas de Cobos",
-      "precio": 52400,
+      "precio": 55400,
       "stock": 0,
       "barcode": "7798145140110"
     },
@@ -5988,7 +6004,7 @@
       "id": 5581,
       "vino": "Cocodrilo",
       "bodega": "Bodega Viñas de Cobos",
-      "precio": 41800,
+      "precio": 44500,
       "stock": -1,
       "barcode": "7798145140424"
     },
@@ -6004,7 +6020,7 @@
       "id": 5583,
       "vino": "Felino cabernet",
       "bodega": "Bodega Viñas de Cobos",
-      "precio": 24100,
+      "precio": 25800,
       "stock": 0,
       "barcode": "7798145140202"
     },
@@ -6012,7 +6028,7 @@
       "id": 5584,
       "vino": "Felino chardonay",
       "bodega": "Bodega Viñas de Cobos",
-      "precio": 24100,
+      "precio": 25800,
       "stock": 0,
       "barcode": "7798145140233"
     },
@@ -6020,7 +6036,7 @@
       "id": 5585,
       "vino": "Felino malbec",
       "bodega": "Bodega Viñas de Cobos",
-      "precio": 24100,
+      "precio": 25800,
       "stock": -1,
       "barcode": "7798145140172"
     },
@@ -6661,7 +6677,7 @@
       "vino": "Gancia S/Alc 6x473",
       "bodega": "CEO",
       "precio": 2100,
-      "stock": -90,
+      "stock": -96,
       "barcode": "7790950147926"
     },
     {
@@ -11244,7 +11260,7 @@
       "id": 6211,
       "vino": "Cadus Assemplage",
       "bodega": "Nieto Senetiner",
-      "precio": 53500,
+      "precio": 57100,
       "stock": 0,
       "barcode": "7790070760234"
     },
@@ -11260,7 +11276,7 @@
       "id": 6213,
       "vino": "Cadus Tupungato Appellation malbec",
       "bodega": "Nieto Senetiner",
-      "precio": 23700,
+      "precio": 26300,
       "stock": 0,
       "barcode": "7790070777461"
     },
@@ -11268,7 +11284,7 @@
       "id": 6214,
       "vino": "Cadus los chacases Appellation",
       "bodega": "Nieto Senetiner",
-      "precio": 23700,
+      "precio": 26300,
       "stock": 0,
       "barcode": "7790070777188"
     },
@@ -11276,7 +11292,7 @@
       "id": 6215,
       "vino": "Cadus tupungato Appellation cabernet",
       "bodega": "Nieto Senetiner",
-      "precio": 23700,
+      "precio": 26300,
       "stock": 0,
       "barcode": "7790070760449"
     },
@@ -11284,7 +11300,7 @@
       "id": 6216,
       "vino": "Don Nicanor  - blend",
       "bodega": "Nieto Senetiner",
-      "precio": 15400,
+      "precio": 16100,
       "stock": -2,
       "barcode": "7793440700915"
     },
@@ -11292,7 +11308,7 @@
       "id": 6217,
       "vino": "Don Nicanor  - cabernet",
       "bodega": "Nieto Senetiner",
-      "precio": 15400,
+      "precio": 16100,
       "stock": -1,
       "barcode": "7793440702698"
     },
@@ -11308,7 +11324,7 @@
       "id": 6219,
       "vino": "Don Nicanor  - malbec",
       "bodega": "Nieto Senetiner",
-      "precio": 15400,
+      "precio": 16100,
       "stock": 0,
       "barcode": "7793440702735"
     },
@@ -11364,7 +11380,7 @@
       "id": 5884,
       "vino": "Emilia Brut rose espumante",
       "bodega": "Nieto Senetiner",
-      "precio": 9200,
+      "precio": 10600,
       "stock": 0,
       "barcode": "7793440002439"
     },
@@ -11372,7 +11388,7 @@
       "id": 6701,
       "vino": "Emilia Coktail Lima",
       "bodega": "Nieto Senetiner",
-      "precio": 8950,
+      "precio": 9900,
       "stock": 19,
       "barcode": "7790070109095"
     },
@@ -11380,7 +11396,7 @@
       "id": 5885,
       "vino": "Emilia Extra Brut espumante",
       "bodega": "Nieto Senetiner",
-      "precio": 9200,
+      "precio": 10600,
       "stock": -1,
       "barcode": "7793440002194"
     },
@@ -11388,7 +11404,7 @@
       "id": 6226,
       "vino": "Emilia clarea coktail",
       "bodega": "Nieto Senetiner",
-      "precio": 8950,
+      "precio": 9900,
       "stock": 21,
       "barcode": "7790070764010"
     },
@@ -11404,7 +11420,7 @@
       "id": 5782,
       "vino": "Emilia dulce espumante",
       "bodega": "Nieto Senetiner",
-      "precio": 9200,
+      "precio": 10600,
       "stock": -2,
       "barcode": "7790070761019"
     },
@@ -11420,7 +11436,7 @@
       "id": 6229,
       "vino": "Emilia rose coktail",
       "bodega": "Nieto Senetiner",
-      "precio": 8950,
+      "precio": 9900,
       "stock": 32,
       "barcode": "7790070764027"
     },
@@ -11428,7 +11444,7 @@
       "id": 6230,
       "vino": "Emilia sangria coktail",
       "bodega": "Nieto Senetiner",
-      "precio": 8950,
+      "precio": 9900,
       "stock": 21,
       "barcode": "7790070764034"
     },
@@ -11436,7 +11452,7 @@
       "id": 6231,
       "vino": "Emilia spritz coktail",
       "bodega": "Nieto Senetiner",
-      "precio": 8950,
+      "precio": 9900,
       "stock": 22,
       "barcode": "7790070764041"
     },
@@ -11468,7 +11484,7 @@
       "id": 6235,
       "vino": "Nieto Patrimonial Malbec Doc",
       "bodega": "Nieto Senetiner",
-      "precio": 10450,
+      "precio": 12300,
       "stock": 0,
       "barcode": "7793440000060"
     },
@@ -11476,7 +11492,7 @@
       "id": 5802,
       "vino": "Nieto Senetier x 1 ( espumante) estuche",
       "bodega": "Nieto Senetiner",
-      "precio": 16200,
+      "precio": 20000,
       "stock": 19,
       "barcode": ""
     },
@@ -11484,7 +11500,7 @@
       "id": 5901,
       "vino": "Nieto Senetiner B.Nat  espumante",
       "bodega": "Nieto Senetiner",
-      "precio": 12800,
+      "precio": 13800,
       "stock": 0,
       "barcode": "7790070761026"
     },
@@ -11492,7 +11508,7 @@
       "id": 5902,
       "vino": "Nieto Senetiner B.rose espumante",
       "bodega": "Nieto Senetiner",
-      "precio": 11850,
+      "precio": 13800,
       "stock": 0,
       "barcode": "7790070761040"
     },
@@ -11516,7 +11532,7 @@
       "id": 6606,
       "vino": "Nieto Senetiner E.Brut 0%",
       "bodega": "Nieto Senetiner",
-      "precio": 16100,
+      "precio": 17900,
       "stock": -1,
       "barcode": "7790070104854"
     },
@@ -11524,7 +11540,7 @@
       "id": 5903,
       "vino": "Nieto Senetiner Extra Brut espumante",
       "bodega": "Nieto Senetiner",
-      "precio": 11850,
+      "precio": 13800,
       "stock": -4,
       "barcode": "7793440700830"
     },
@@ -11564,7 +11580,7 @@
       "id": 6242,
       "vino": "Nieto senetiner  - pinot",
       "bodega": "Nieto Senetiner",
-      "precio": 8250,
+      "precio": 9200,
       "stock": -2,
       "barcode": "7793440704876"
     },
@@ -11580,7 +11596,7 @@
       "id": 6666,
       "vino": "Nieto senetiner Malbec Pinot 0% ",
       "bodega": "Nieto Senetiner",
-      "precio": 11400,
+      "precio": 12300,
       "stock": 57,
       "barcode": "7790070106919"
     },
@@ -11596,7 +11612,7 @@
       "id": 6623,
       "vino": "Nieto senetiner 0% chardonai",
       "bodega": "Nieto senetiner",
-      "precio": 11400,
+      "precio": 12300,
       "stock": 32,
       "barcode": "7790070104847"
     },
@@ -11604,7 +11620,7 @@
       "id": 6624,
       "vino": "Nieto senetiner 0% malbec rose",
       "bodega": "Nieto senetiner",
-      "precio": 11400,
+      "precio": 12300,
       "stock": 11,
       "barcode": "7790070106919"
     },
@@ -13982,5 +13998,5 @@
       "vendidos": 17
     }
   ],
-  "lastUpdate": "2026-12-07T13:15:24.905Z"
+  "lastUpdate": "2026-12-07T14:38:23.546Z"
 }
