@@ -276,7 +276,7 @@
       "id": 6696,
       "vino": "Ultima Carta",
       "bodega": "Vinos",
-      "precio": 2800,
+      "precio": 2950,
       "stock": -5,
       "barcode": "8436613745137"
     },
@@ -437,7 +437,7 @@
       "vino": "Crujitas clasicas",
       "bodega": "9 de oro",
       "precio": 1200,
-      "stock": 0,
+      "stock": -1,
       "barcode": "5799280146090"
     },
     {
@@ -772,7 +772,7 @@
       "id": 5069,
       "vino": "Gancia x 1lt",
       "bodega": "APERITIVOS",
-      "precio": 8500,
+      "precio": 8800,
       "stock": -11,
       "barcode": "7790950000160"
     },
@@ -997,7 +997,7 @@
       "vino": "Agua Bidon Fresh",
       "bodega": "BAGGIO",
       "precio": 2850,
-      "stock": 3,
+      "stock": 2,
       "barcode": "7790036975566"
     },
     {
@@ -1029,7 +1029,7 @@
       "vino": "Agua Saborizada x1,5 limone",
       "bodega": "BAGGIO",
       "precio": 1600,
-      "stock": -15,
+      "stock": -18,
       "barcode": "7790036008974"
     },
     {
@@ -1053,7 +1053,7 @@
       "vino": "Agua Saborizada x1,5 mix frutal",
       "bodega": "BAGGIO",
       "precio": 1600,
-      "stock": 6,
+      "stock": 5,
       "barcode": "7790036001678"
     },
     {
@@ -1165,7 +1165,7 @@
       "vino": "Pronto baggio multifrutal",
       "bodega": "BAGGIO",
       "precio": 2200,
-      "stock": 6,
+      "stock": 5,
       "barcode": "7790036000466"
     },
     {
@@ -1189,7 +1189,7 @@
       "vino": "Soda Fresh 2,25",
       "bodega": "BAGGIO",
       "precio": 1250,
-      "stock": -38,
+      "stock": -42,
       "barcode": "7790036975481"
     },
     {
@@ -2069,7 +2069,7 @@
       "vino": "Callia Varietales  - malbec",
       "bodega": "BODEGA CALLIA",
       "precio": 4250,
-      "stock": 26,
+      "stock": 25,
       "barcode": "7798108833462"
     },
     {
@@ -2309,7 +2309,7 @@
       "vino": "Chandon Delice",
       "bodega": "BODEGA CHANDON",
       "precio": 20700,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7790975198651"
     },
     {
@@ -2404,7 +2404,7 @@
       "id": 5212,
       "vino": "Don David  - cabernet",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 9000,
+      "precio": 9300,
       "stock": 0,
       "barcode": "7790189000177"
     },
@@ -2412,7 +2412,7 @@
       "id": 5213,
       "vino": "Don David  - malbec",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 9000,
+      "precio": 9300,
       "stock": 0,
       "barcode": "7790189001129"
     },
@@ -2420,7 +2420,7 @@
       "id": 5214,
       "vino": "Don David - syrah",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 9000,
+      "precio": 9300,
       "stock": 0,
       "barcode": "7790189040036"
     },
@@ -2428,7 +2428,7 @@
       "id": 5215,
       "vino": "Don David - tannat",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 9000,
+      "precio": 9300,
       "stock": 0,
       "barcode": "7790189040111"
     },
@@ -2436,7 +2436,7 @@
       "id": 5216,
       "vino": "Don David Reserva  - cabernet",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 12300,
+      "precio": 12800,
       "stock": 0,
       "barcode": "7790189042030"
     },
@@ -2444,7 +2444,7 @@
       "id": 5217,
       "vino": "Don David Reserva  - malbec",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 12300,
+      "precio": 12800,
       "stock": 0,
       "barcode": "7790189042023"
     },
@@ -2452,7 +2452,7 @@
       "id": 5218,
       "vino": "El Esteco Malbec",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 21300,
+      "precio": 22100,
       "stock": 0,
       "barcode": "7798136300158"
     },
@@ -2460,7 +2460,7 @@
       "id": 5219,
       "vino": "El Esteco old wines",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 26600,
+      "precio": 27650,
       "stock": 0,
       "barcode": ""
     },
@@ -2476,7 +2476,7 @@
       "id": 5221,
       "vino": "Elementos Torrontes Dulce",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 6400,
+      "precio": 6600,
       "stock": 0,
       "barcode": "7798136300387"
     },
@@ -2492,7 +2492,7 @@
       "id": 5223,
       "vino": "Elementos Varietales - cabernet",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 6400,
+      "precio": 6600,
       "stock": 0,
       "barcode": "7790189021011"
     },
@@ -2500,7 +2500,7 @@
       "id": 5224,
       "vino": "Elementos Varietales - malbec",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 6400,
+      "precio": 6600,
       "stock": 0,
       "barcode": "7790189021028"
     },
@@ -2508,7 +2508,7 @@
       "id": 5225,
       "vino": "Elementos Varietales - rosado",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 6400,
+      "precio": 6600,
       "stock": 0,
       "barcode": "7790189042597"
     },
@@ -2516,7 +2516,7 @@
       "id": 5226,
       "vino": "Elementos Varietales - syrah",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 6400,
+      "precio": 6600,
       "stock": 0,
       "barcode": "7790189021035"
     },
@@ -2524,7 +2524,7 @@
       "id": 5227,
       "vino": "Elementos Varietales - tanat",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 6400,
+      "precio": 6600,
       "stock": 0,
       "barcode": "7790189021042"
     },
@@ -2532,7 +2532,7 @@
       "id": 5228,
       "vino": "Elementos Varietales - torrontes",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 6400,
+      "precio": 6600,
       "stock": -1,
       "barcode": "7790189021059"
     },
@@ -2548,7 +2548,7 @@
       "id": 5230,
       "vino": "Fincas Notables Malbec",
       "bodega": "BODEGA EL ESTECO",
-      "precio": 35300,
+      "precio": 36700,
       "stock": 0,
       "barcode": "7798136300622"
     },
@@ -2629,7 +2629,7 @@
       "vino": "Deseado Rose espumante dulce",
       "bodega": "BODEGA FLIA SCHROEDER",
       "precio": 10500,
-      "stock": -10,
+      "stock": -11,
       "barcode": "7798116191486"
     },
     {
@@ -2805,7 +2805,7 @@
       "vino": "Intimo  malbec",
       "bodega": "BODEGA H.CANALE",
       "precio": 8500,
-      "stock": -11,
+      "stock": -12,
       "barcode": "7790805131216"
     },
     {
@@ -2877,7 +2877,7 @@
       "vino": "Jugo de uva Correa Grieco",
       "bodega": "BODEGA LA CAROYENSE",
       "precio": 4500,
-      "stock": 15,
+      "stock": 14,
       "barcode": "7795633003049"
     },
     {
@@ -3445,7 +3445,7 @@
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 10700,
-      "stock": 2,
+      "stock": 0,
       "barcode": "7790577002165"
     },
     {
@@ -3493,7 +3493,7 @@
       "vino": "Trumpeter brut nature",
       "bodega": "BODEGA RUTINI",
       "precio": 14900,
-      "stock": 11,
+      "stock": 10,
       "barcode": "7790577040020"
     },
     {
@@ -3901,7 +3901,7 @@
       "vino": "salentein brut nature estuche x1",
       "bodega": "BODEGA SALENTEIN",
       "precio": 19200,
-      "stock": 1,
+      "stock": 0,
       "barcode": "7798074864484"
     },
     {
@@ -4036,7 +4036,7 @@
       "id": 5371,
       "vino": "Alaris  cabernet",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 4900,
+      "precio": 5100,
       "stock": 0,
       "barcode": "7790240107500"
     },
@@ -4044,7 +4044,7 @@
       "id": 5372,
       "vino": "Alaris  malbec",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 4900,
+      "precio": 5100,
       "stock": 0,
       "barcode": "7790240017045"
     },
@@ -4052,7 +4052,7 @@
       "id": 5373,
       "vino": "Fond de Cave  - cabernet",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 9050,
+      "precio": 9400,
       "stock": 24,
       "barcode": "7790240002010"
     },
@@ -4060,7 +4060,7 @@
       "id": 5374,
       "vino": "Fond de Cave  - malbec",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 9050,
+      "precio": 9400,
       "stock": 6,
       "barcode": "7790240041460"
     },
@@ -4068,7 +4068,7 @@
       "id": 5375,
       "vino": "Fond de Cave Gran  Reserva - blend",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 24700,
+      "precio": 25700,
       "stock": 3,
       "barcode": "7790240094732"
     },
@@ -4076,7 +4076,7 @@
       "id": 5376,
       "vino": "Fond de Cave Gran  Reserva - malbec",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 24700,
+      "precio": 25700,
       "stock": 2,
       "barcode": "7790240042481"
     },
@@ -4084,7 +4084,7 @@
       "id": 5377,
       "vino": "Fond de Cave Reserva - malbec",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 12400,
+      "precio": 12850,
       "stock": 10,
       "barcode": "7790240128673"
     },
@@ -4092,7 +4092,7 @@
       "id": 5378,
       "vino": "Fond de Cave Reserva caber franc",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 12400,
+      "precio": 12850,
       "stock": 12,
       "barcode": "7790240041170"
     },
@@ -4116,7 +4116,7 @@
       "id": 5381,
       "vino": "Trapiche Reserva Varietales - cabernet",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 9900,
+      "precio": 10250,
       "stock": 4,
       "barcode": "7790240094466"
     },
@@ -4124,8 +4124,8 @@
       "id": 5382,
       "vino": "Trapiche Reserva Varietales - malbec",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 9900,
-      "stock": 2,
+      "precio": 10250,
+      "stock": -4,
       "barcode": "7790240094459"
     },
     {
@@ -4140,7 +4140,7 @@
       "id": 6665,
       "vino": "Trapiche tesoro",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 14400,
+      "precio": 14950,
       "stock": 1,
       "barcode": "7791540053887"
     },
@@ -4437,7 +4437,7 @@
       "vino": "Santa Julia Chenin Dulce",
       "bodega": "BODEGA ZUCCARDI",
       "precio": 6700,
-      "stock": 72,
+      "stock": 71,
       "barcode": "7791728247091"
     },
     {
@@ -4684,15 +4684,15 @@
       "id": 5058,
       "vino": "Branca x 750",
       "bodega": "BRANCA",
-      "precio": 20700,
-      "stock": -29,
+      "precio": 25050,
+      "stock": -30,
       "barcode": "7790290101602"
     },
     {
       "id": 5059,
       "vino": "Branca x1000",
       "bodega": "BRANCA",
-      "precio": 28100,
+      "precio": 30300,
       "stock": -4,
       "barcode": "7790290000523"
     },
@@ -4701,7 +4701,7 @@
       "vino": "Hormiga Negra",
       "bodega": "Baudron",
       "precio": 4100,
-      "stock": -25,
+      "stock": -28,
       "barcode": "7798001610368"
     },
     {
@@ -5045,7 +5045,7 @@
       "vino": "Escorihuela Gascon Rosaura - malbec",
       "bodega": "Bodega Escorihuela",
       "precio": 26100,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7790415133471"
     },
     {
@@ -5469,7 +5469,7 @@
       "vino": "Las Perdices CHAC CHAC - malbec",
       "bodega": "Bodega Las Perdices",
       "precio": 9050,
-      "stock": 8,
+      "stock": 7,
       "barcode": "7798123971569"
     },
     {
@@ -5565,7 +5565,7 @@
       "vino": "Las Perdices bag in box x3L",
       "bodega": "Bodega Las Perdices",
       "precio": 25700,
-      "stock": 5,
+      "stock": 0,
       "barcode": "7798123970616"
     },
     {
@@ -5621,7 +5621,7 @@
       "vino": "Foster Altepes",
       "bodega": "Bodega Lorca",
       "precio": 18700,
-      "stock": 12,
+      "stock": 10,
       "barcode": "7798103165711"
     },
     {
@@ -5629,7 +5629,7 @@
       "vino": "Foster Barrancos",
       "bodega": "Bodega Lorca",
       "precio": 18700,
-      "stock": 11,
+      "stock": 10,
       "barcode": "7798103165728"
     },
     {
@@ -6285,7 +6285,7 @@
       "vino": "Angelica Zapata Malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 36300,
-      "stock": 58,
+      "stock": 57,
       "barcode": "7794450008275"
     },
     {
@@ -6396,7 +6396,7 @@
       "id": 5614,
       "vino": "El enemigo cabenet Franc",
       "bodega": "CATENA ZAPATA",
-      "precio": 22800,
+      "precio": 27600,
       "stock": 31,
       "barcode": "7794450003645"
     },
@@ -6669,7 +6669,7 @@
       "vino": "Caja navideña medium",
       "bodega": "CEO",
       "precio": 42000,
-      "stock": 0,
+      "stock": -1,
       "barcode": ""
     },
     {
@@ -6677,7 +6677,7 @@
       "vino": "Gancia S/Alc 6x473",
       "bodega": "CEO",
       "precio": 2100,
-      "stock": -96,
+      "stock": -97,
       "barcode": "7790950147926"
     },
     {
@@ -6885,7 +6885,7 @@
       "vino": "Coca Cola 1,5",
       "bodega": "COCA COLA",
       "precio": 4800,
-      "stock": -59,
+      "stock": -61,
       "barcode": "7790895000430"
     },
     {
@@ -6893,7 +6893,7 @@
       "vino": "Coca Cola 2,25",
       "bodega": "COCA COLA",
       "precio": 6650,
-      "stock": -11,
+      "stock": -12,
       "barcode": "7790895000997"
     },
     {
@@ -6909,7 +6909,7 @@
       "vino": "Coca Cola Retornable",
       "bodega": "COCA COLA",
       "precio": 4450,
-      "stock": 36,
+      "stock": 35,
       "barcode": "7790895000218"
     },
     {
@@ -6941,7 +6941,7 @@
       "vino": "Coca Cola vidrio",
       "bodega": "COCA COLA",
       "precio": 3300,
-      "stock": -10,
+      "stock": -13,
       "barcode": "7790895005374"
     },
     {
@@ -6973,7 +6973,7 @@
       "vino": "Powerade x500 azul",
       "bodega": "COCA COLA",
       "precio": 2700,
-      "stock": -7,
+      "stock": -8,
       "barcode": "7790895640025"
     },
     {
@@ -6997,7 +6997,7 @@
       "vino": "Schwepps pomelo",
       "bodega": "COCA COLA",
       "precio": 4800,
-      "stock": -27,
+      "stock": -28,
       "barcode": "7790895010088"
     },
     {
@@ -7005,7 +7005,7 @@
       "vino": "Schwepps tonica",
       "bodega": "COCA COLA",
       "precio": 4800,
-      "stock": -13,
+      "stock": -14,
       "barcode": "7790895006715"
     },
     {
@@ -7381,7 +7381,7 @@
       "vino": "kaiserdom IPA",
       "bodega": "Cervezas Importadas latas",
       "precio": 7150,
-      "stock": -4,
+      "stock": -5,
       "barcode": "4004591039476"
     },
     {
@@ -7493,7 +7493,7 @@
       "vino": "Corona x 710",
       "bodega": "Cervezas Nacionales latas",
       "precio": 6500,
-      "stock": 3,
+      "stock": 2,
       "barcode": "7792798003716"
     },
     {
@@ -7572,15 +7572,15 @@
       "id": 5703,
       "vino": "Grolsch 1L",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 6300,
-      "stock": -13,
+      "precio": 6500,
+      "stock": -14,
       "barcode": "7793147570842"
     },
     {
       "id": 5704,
       "vino": "Grolsch x 473",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 3800,
+      "precio": 4000,
       "stock": -7,
       "barcode": "7793147570866"
     },
@@ -7597,7 +7597,7 @@
       "vino": "Heineken x 473",
       "bodega": "Cervezas Nacionales latas",
       "precio": 3970,
-      "stock": -32,
+      "stock": -38,
       "barcode": "7793147009199"
     },
     {
@@ -7612,7 +7612,7 @@
       "id": 5708,
       "vino": "Imperial  x 473 ipa",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 3100,
+      "precio": 3300,
       "stock": -1,
       "barcode": "7793147570743"
     },
@@ -7620,7 +7620,7 @@
       "id": 5709,
       "vino": "Imperial Golden x 473",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 2900,
+      "precio": 3000,
       "stock": 0,
       "barcode": "7793147571689"
     },
@@ -7628,7 +7628,7 @@
       "id": 5710,
       "vino": "Imperial x 473 Extra Lager",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 2750,
+      "precio": 2800,
       "stock": -10,
       "barcode": "7793147000752"
     },
@@ -7636,7 +7636,7 @@
       "id": 5711,
       "vino": "Imperial x 473 stout",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 3100,
+      "precio": 3300,
       "stock": -6,
       "barcode": "7793147001742"
     },
@@ -7644,8 +7644,8 @@
       "id": 5712,
       "vino": "Miller 1L",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 5050,
-      "stock": -10,
+      "precio": 5350,
+      "stock": -12,
       "barcode": "7793147570088"
     },
     {
@@ -7660,7 +7660,7 @@
       "id": 5714,
       "vino": "Miller x 473",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 3000,
+      "precio": 3100,
       "stock": -31,
       "barcode": "7793147573386"
     },
@@ -7677,7 +7677,7 @@
       "vino": "Patagonia x 730 24/7",
       "bodega": "Cervezas Nacionales latas",
       "precio": 6900,
-      "stock": -11,
+      "stock": -12,
       "barcode": "7792798002399"
     },
     {
@@ -7685,7 +7685,7 @@
       "vino": "Patagonia x 730 Amber Lager",
       "bodega": "Cervezas Nacionales latas",
       "precio": 6900,
-      "stock": -9,
+      "stock": -10,
       "barcode": "7792798002351"
     },
     {
@@ -7716,15 +7716,15 @@
       "id": 5721,
       "vino": "Santa Fe Pilsen x 473",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 2500,
-      "stock": -11,
+      "precio": 2600,
+      "stock": -12,
       "barcode": "7793147572075"
     },
     {
       "id": 5722,
       "vino": "Santa Fe x 473",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 2500,
+      "precio": 2600,
       "stock": -19,
       "barcode": "7793147570286"
     },
@@ -7732,7 +7732,7 @@
       "id": 5723,
       "vino": "Santa fe 1L",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 4500,
+      "precio": 4550,
       "stock": -9,
       "barcode": "7793147573744"
     },
@@ -7804,7 +7804,7 @@
       "id": 5731,
       "vino": "Warsteiner 1L",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 5750,
+      "precio": 5950,
       "stock": -11,
       "barcode": "7793147570989"
     },
@@ -7812,7 +7812,7 @@
       "id": 5732,
       "vino": "Warsteiner x 473",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 3400,
+      "precio": 3600,
       "stock": 0,
       "barcode": "7793147570927"
     },
@@ -7837,7 +7837,7 @@
       "vino": "cerveza 361 x750",
       "bodega": "Cervezas Nacionales latas",
       "precio": 2400,
-      "stock": -9,
+      "stock": -15,
       "barcode": "7798054013697"
     },
     {
@@ -7924,7 +7924,7 @@
       "id": 5741,
       "vino": "Colon Varietales - cabernet",
       "bodega": "Colon",
-      "precio": 5600,
+      "precio": 5700,
       "stock": 16,
       "barcode": "7790168000488"
     },
@@ -7964,7 +7964,7 @@
       "id": 5743,
       "vino": "costa y pampa pinot",
       "bodega": "Costa y Pampa",
-      "precio": 23400,
+      "precio": 24350,
       "stock": -1,
       "barcode": "7790240096682"
     },
@@ -8021,7 +8021,7 @@
       "vino": "DAMAJUANA Crotta x 5 lts Blanco dulce",
       "bodega": "Crotta",
       "precio": 13800,
-      "stock": 1,
+      "stock": 0,
       "barcode": "7794068000043"
     },
     {
@@ -8045,7 +8045,7 @@
       "vino": "DAMAJUANA Crotta x 5Lts Tinto",
       "bodega": "Crotta",
       "precio": 13100,
-      "stock": 29,
+      "stock": 28,
       "barcode": "7794068000012"
     },
     {
@@ -8117,7 +8117,7 @@
       "vino": "Oporto Crotta",
       "bodega": "Crotta",
       "precio": 8400,
-      "stock": 8,
+      "stock": 6,
       "barcode": "7794068001057"
     },
     {
@@ -8397,7 +8397,7 @@
       "vino": "Copa agua windsor",
       "bodega": "ESTUCHES CON COPAS",
       "precio": 2500,
-      "stock": 0,
+      "stock": -2,
       "barcode": "7891155008194"
     },
     {
@@ -8668,7 +8668,7 @@
       "id": 6105,
       "vino": "Jeez El Abuelo",
       "bodega": "El abuelo",
-      "precio": 7400,
+      "precio": 8650,
       "stock": 2,
       "barcode": "7790119000031"
     },
@@ -8676,7 +8676,7 @@
       "id": 6133,
       "vino": "Marsalla El Abuelo",
       "bodega": "El abuelo",
-      "precio": 7400,
+      "precio": 8650,
       "stock": 18,
       "barcode": "7790119010528"
     },
@@ -9068,7 +9068,7 @@
       "id": 5950,
       "vino": "Alma Mora Select Reserva  malbec",
       "bodega": "FINCA LAS MORAS",
-      "precio": 8400,
+      "precio": 8700,
       "stock": 20,
       "barcode": "7791540044106"
     },
@@ -9076,7 +9076,7 @@
       "id": 5951,
       "vino": "Alma Mora Select Reserva blend",
       "bodega": "FINCA LAS MORAS",
-      "precio": 8400,
+      "precio": 8700,
       "stock": 15,
       "barcode": "7791540049767"
     },
@@ -9084,7 +9084,7 @@
       "id": 5952,
       "vino": "Alma Mora blanco dulce",
       "bodega": "FINCA LAS MORAS",
-      "precio": 7050,
+      "precio": 7300,
       "stock": 13,
       "barcode": "7791540044540"
     },
@@ -9092,7 +9092,7 @@
       "id": 5953,
       "vino": "Alma Mora cabernet",
       "bodega": "FINCA LAS MORAS",
-      "precio": 7050,
+      "precio": 7300,
       "stock": 13,
       "barcode": "7790240042085"
     },
@@ -9100,7 +9100,7 @@
       "id": 5954,
       "vino": "Alma Mora malbec",
       "bodega": "FINCA LAS MORAS",
-      "precio": 7050,
+      "precio": 7300,
       "stock": 11,
       "barcode": "7790240042108"
     },
@@ -9116,7 +9116,7 @@
       "id": 5956,
       "vino": "Alma Mora syrah",
       "bodega": "FINCA LAS MORAS",
-      "precio": 7050,
+      "precio": 7300,
       "stock": 4,
       "barcode": "7790240042092"
     },
@@ -9148,7 +9148,7 @@
       "id": 5957,
       "vino": "Dada Fca Las Moras  Caramel",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6700,
+      "precio": 6950,
       "stock": -1,
       "barcode": "7791540999147"
     },
@@ -9156,7 +9156,7 @@
       "id": 5958,
       "vino": "Dada Fca Las Moras 1",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6700,
+      "precio": 6950,
       "stock": 2,
       "barcode": "7791540044502"
     },
@@ -9164,7 +9164,7 @@
       "id": 5959,
       "vino": "Dada Fca Las Moras 2",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6700,
+      "precio": 6950,
       "stock": 21,
       "barcode": "7791540044519"
     },
@@ -9172,7 +9172,7 @@
       "id": 5960,
       "vino": "Dada Fca Las Moras 3",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6700,
+      "precio": 6950,
       "stock": 18,
       "barcode": "7791540044526"
     },
@@ -9180,7 +9180,7 @@
       "id": 5961,
       "vino": "Dada Fca Las Moras 391 caber",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6700,
+      "precio": 6950,
       "stock": 55,
       "barcode": "7791540047855"
     },
@@ -9188,7 +9188,7 @@
       "id": 5962,
       "vino": "Dada Fca Las Moras 391 malb",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6700,
+      "precio": 6950,
       "stock": 29,
       "barcode": "7791540047862"
     },
@@ -9204,7 +9204,7 @@
       "id": 5964,
       "vino": "Dada Fca Las Moras 6 honey",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6700,
+      "precio": 6950,
       "stock": 11,
       "barcode": ""
     },
@@ -9212,7 +9212,7 @@
       "id": 5965,
       "vino": "Dada Fca Las Moras 8",
       "bodega": "FINCA LAS MORAS",
-      "precio": 7000,
+      "precio": 7250,
       "stock": 2,
       "barcode": "7791540049590"
     },
@@ -9220,7 +9220,7 @@
       "id": 5966,
       "vino": "Finca Las Moras blanco dulce",
       "bodega": "FINCA LAS MORAS",
-      "precio": 4950,
+      "precio": 5100,
       "stock": 16,
       "barcode": "7791540047916"
     },
@@ -9228,7 +9228,7 @@
       "id": 5967,
       "vino": "Finca Las Moras cabernet",
       "bodega": "FINCA LAS MORAS",
-      "precio": 4950,
+      "precio": 5100,
       "stock": 16,
       "barcode": "7790240128574"
     },
@@ -9236,15 +9236,15 @@
       "id": 5968,
       "vino": "Finca Las Moras malbec",
       "bodega": "FINCA LAS MORAS",
-      "precio": 4950,
-      "stock": 14,
+      "precio": 5100,
+      "stock": 13,
       "barcode": "7790240128598"
     },
     {
       "id": 5969,
       "vino": "Finca Las Moras rosado dulce",
       "bodega": "FINCA LAS MORAS",
-      "precio": 4950,
+      "precio": 5100,
       "stock": 4,
       "barcode": "7791540047909"
     },
@@ -9252,7 +9252,7 @@
       "id": 5970,
       "vino": "Finca Las Moras syrah",
       "bodega": "FINCA LAS MORAS",
-      "precio": 4950,
+      "precio": 5100,
       "stock": 18,
       "barcode": "7790240128581"
     },
@@ -9260,7 +9260,7 @@
       "id": 5971,
       "vino": "Los Intocables Black Cabernet",
       "bodega": "FINCA LAS MORAS",
-      "precio": 10750,
+      "precio": 11150,
       "stock": 6,
       "barcode": "7791540049354"
     },
@@ -9268,7 +9268,7 @@
       "id": 5972,
       "vino": "Los Intocables Black Malbec",
       "bodega": "FINCA LAS MORAS",
-      "precio": 10750,
+      "precio": 11150,
       "stock": 11,
       "barcode": "7791540049347"
     },
@@ -9276,7 +9276,7 @@
       "id": 5973,
       "vino": "Los Intocables Blend Syrah Merlot",
       "bodega": "FINCA LAS MORAS",
-      "precio": 10750,
+      "precio": 11150,
       "stock": 8,
       "barcode": "7791540054037"
     },
@@ -9292,7 +9292,7 @@
       "id": 5975,
       "vino": "Los intocables Double Oak ( Azul)",
       "bodega": "FINCA LAS MORAS",
-      "precio": 10750,
+      "precio": 11150,
       "stock": 10,
       "barcode": "7791540999789"
     },
@@ -9316,7 +9316,7 @@
       "id": 5978,
       "vino": "Mora Negra",
       "bodega": "FINCA LAS MORAS",
-      "precio": 57150,
+      "precio": 59400,
       "stock": 3,
       "barcode": "7790240140255"
     },
@@ -9332,7 +9332,7 @@
       "id": 5980,
       "vino": "Paz franc",
       "bodega": "FINCA LAS MORAS",
-      "precio": 12300,
+      "precio": 12800,
       "stock": 16,
       "barcode": "7790240093773"
     },
@@ -9340,7 +9340,7 @@
       "id": 5981,
       "vino": "Paz malbec",
       "bodega": "FINCA LAS MORAS",
-      "precio": 12300,
+      "precio": 12800,
       "stock": 4,
       "barcode": "7790240093780"
     },
@@ -9389,7 +9389,7 @@
       "vino": "Fabre Montmayou Terrunio Reserva Cabernet",
       "bodega": "FRATELLI BRANCA",
       "precio": 11000,
-      "stock": -3,
+      "stock": -5,
       "barcode": "7798000211023"
     },
     {
@@ -9556,7 +9556,7 @@
       "id": 6006,
       "vino": "Finca La Celia Reseva Malbec",
       "bodega": "Fca.LA CELIA",
-      "precio": 9250,
+      "precio": 9300,
       "stock": -14,
       "barcode": "7798141877058"
     },
@@ -9564,7 +9564,7 @@
       "id": 6007,
       "vino": "Finca La celia Reseva Cabernet",
       "bodega": "Fca.LA CELIA",
-      "precio": 9250,
+      "precio": 9300,
       "stock": 0,
       "barcode": ""
     },
@@ -9572,7 +9572,7 @@
       "id": 6008,
       "vino": "Finca La celia heritage",
       "bodega": "Fca.LA CELIA",
-      "precio": 45750,
+      "precio": 46600,
       "stock": -1,
       "barcode": "7798141871469"
     },
@@ -10061,7 +10061,7 @@
       "vino": "Gordo Motoneta",
       "bodega": "Gordo motoneta garage wines",
       "precio": 4900,
-      "stock": -8,
+      "stock": -9,
       "barcode": "7798366220028"
     },
     {
@@ -10540,7 +10540,7 @@
       "id": 6373,
       "vino": "Bautismo  - blend",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 5750,
+      "precio": 5950,
       "stock": 0,
       "barcode": "7791540049927"
     },
@@ -10548,7 +10548,7 @@
       "id": 6374,
       "vino": "Bautismo  - malbec",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 5750,
+      "precio": 5950,
       "stock": 1,
       "barcode": "7791540049910"
     },
@@ -10556,7 +10556,7 @@
       "id": 6375,
       "vino": "Bautismo - rosado",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 5750,
+      "precio": 5950,
       "stock": 6,
       "barcode": "7791540049941"
     },
@@ -10564,7 +10564,7 @@
       "id": 6380,
       "vino": "El Regreso",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 6700,
+      "precio": 6950,
       "stock": 0,
       "barcode": "7791540052804"
     },
@@ -10572,7 +10572,7 @@
       "id": 6385,
       "vino": "Gran Nacha",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 7250,
+      "precio": 7550,
       "stock": 9,
       "barcode": "7791540052880"
     },
@@ -10580,7 +10580,7 @@
       "id": 6408,
       "vino": "el que rie ultimo rie mejor",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 9200,
+      "precio": 9550,
       "stock": 8,
       "barcode": "7791540052057"
     },
@@ -10597,7 +10597,7 @@
       "vino": "Fca La Linda malbec",
       "bodega": "LUIGGI BOSCA",
       "precio": 9580,
-      "stock": -3,
+      "stock": -4,
       "barcode": "7791203003341"
     },
     {
@@ -10716,7 +10716,7 @@
       "id": 6625,
       "vino": "El cazador",
       "bodega": "MASCOTA",
-      "precio": 5700,
+      "precio": 5900,
       "stock": 13,
       "barcode": "7790762754107"
     },
@@ -10740,7 +10740,7 @@
       "id": 6567,
       "vino": "Mascota cabernet",
       "bodega": "MASCOTA",
-      "precio": 15100,
+      "precio": 15650,
       "stock": -1,
       "barcode": "7790762054085"
     },
@@ -10748,7 +10748,7 @@
       "id": 6163,
       "vino": "Mascota malbec",
       "bodega": "MASCOTA",
-      "precio": 15100,
+      "precio": 15650,
       "stock": -1,
       "barcode": "7790762050124"
     },
@@ -10773,7 +10773,7 @@
       "vino": "Gaseosas Mocoreta Lima",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -43,
+      "stock": -47,
       "barcode": "7790036004600"
     },
     {
@@ -10797,7 +10797,7 @@
       "vino": "Gaseosas Mocoreta Pomelo",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -65,
+      "stock": -66,
       "barcode": "7790036004594"
     },
     {
@@ -10805,7 +10805,7 @@
       "vino": "Gaseosas Mocoreta Pomelo Rosado",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -37,
+      "stock": -40,
       "barcode": "7790036105956"
     },
     {
@@ -11108,7 +11108,7 @@
       "id": 6196,
       "vino": "Los Arboles cabernet",
       "bodega": "NAVARRO CORREAS",
-      "precio": 5450,
+      "precio": 5700,
       "stock": 17,
       "barcode": "7791250000942"
     },
@@ -11116,7 +11116,7 @@
       "id": 6197,
       "vino": "Los Arboles malbec",
       "bodega": "NAVARRO CORREAS",
-      "precio": 5450,
+      "precio": 5700,
       "stock": 0,
       "barcode": "7791250000935"
     },
@@ -11124,7 +11124,7 @@
       "id": 5789,
       "vino": "Navarro Correa Dulcet  espumante dulce",
       "bodega": "NAVARRO CORREAS",
-      "precio": 12400,
+      "precio": 12700,
       "stock": 0,
       "barcode": "7791250001444"
     },
@@ -11132,7 +11132,7 @@
       "id": 5899,
       "vino": "Navarro Correa Extra Brut espumante",
       "bodega": "NAVARRO CORREAS",
-      "precio": 12400,
+      "precio": 12700,
       "stock": 0,
       "barcode": "7791250001529"
     },
@@ -11140,7 +11140,7 @@
       "id": 5900,
       "vino": "Navarro Correa Extra Brut rose espumante",
       "bodega": "NAVARRO CORREAS",
-      "precio": 12400,
+      "precio": 12700,
       "stock": 0,
       "barcode": "7791250001543"
     },
@@ -11148,7 +11148,7 @@
       "id": 6198,
       "vino": "Navarro Correa Reserva cabernet",
       "bodega": "NAVARRO CORREAS",
-      "precio": 11200,
+      "precio": 11650,
       "stock": 0,
       "barcode": "7790649000136"
     },
@@ -11156,7 +11156,7 @@
       "id": 6199,
       "vino": "Navarro Correa Reserva malbec",
       "bodega": "NAVARRO CORREAS",
-      "precio": 11200,
+      "precio": 11650,
       "stock": 0,
       "barcode": "7790649000112"
     },
@@ -11164,7 +11164,7 @@
       "id": 6200,
       "vino": "Navarro.Correas Colección Privada cabernet",
       "bodega": "NAVARRO CORREAS",
-      "precio": 8900,
+      "precio": 9200,
       "stock": 0,
       "barcode": "7791250001680"
     },
@@ -11172,7 +11172,7 @@
       "id": 6201,
       "vino": "Navarro.Correas Colección Privada malbec",
       "bodega": "NAVARRO CORREAS",
-      "precio": 8900,
+      "precio": 9200,
       "stock": 0,
       "barcode": ""
     },
@@ -11180,7 +11180,7 @@
       "id": 6202,
       "vino": "Navarro.Correas Colección Privada merlot",
       "bodega": "NAVARRO CORREAS",
-      "precio": 8900,
+      "precio": 9200,
       "stock": 0,
       "barcode": "7791250001703"
     },
@@ -11357,7 +11357,7 @@
       "vino": "Emilia  - chardonay",
       "bodega": "Nieto Senetiner",
       "precio": 7300,
-      "stock": 5,
+      "stock": 4,
       "barcode": "7790070778109"
     },
     {
@@ -11413,7 +11413,7 @@
       "vino": "Emilia dulce blanco dulce",
       "bodega": "Nieto Senetiner",
       "precio": 7300,
-      "stock": 60,
+      "stock": 59,
       "barcode": "7790070760777"
     },
     {
@@ -11637,7 +11637,7 @@
       "vino": "O61 Red Blend",
       "bodega": "O62",
       "precio": 10800,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7798081669164"
     },
     {
@@ -11956,7 +11956,7 @@
       "id": 6275,
       "vino": "real etiqueta negra",
       "bodega": "SIDRAS",
-      "precio": 4900,
+      "precio": 5750,
       "stock": 0,
       "barcode": "7790119002509"
     },
@@ -12485,7 +12485,7 @@
       "vino": "Doña Paula  - Chardonay",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8400,
-      "stock": 17,
+      "stock": 16,
       "barcode": "7798090160072"
     },
     {
@@ -12741,7 +12741,7 @@
       "vino": "Indomable blend de malbec",
       "bodega": "Vicentin Family Wines",
       "precio": 12500,
-      "stock": -16,
+      "stock": -17,
       "barcode": "7798127632077"
     },
     {
@@ -12877,7 +12877,7 @@
       "vino": "Sottano  - malbec",
       "bodega": "Vicentin Family Wines",
       "precio": 8800,
-      "stock": -14,
+      "stock": -16,
       "barcode": "7798127630011"
     },
     {
@@ -13957,7 +13957,7 @@
       "vino": "vinos para cocinar",
       "bodega": "vinos para cocinar",
       "precio": 2000,
-      "stock": 547,
+      "stock": 541,
       "barcode": ""
     }
   ],
@@ -13967,7 +13967,7 @@
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 10700,
-      "vendidos": 25
+      "vendidos": 26
     },
     {
       "id": 5332,
@@ -13984,19 +13984,19 @@
       "vendidos": 18
     },
     {
-      "id": 6224,
-      "vino": "Emilia  - malbec",
-      "bodega": "Nieto Senetiner",
-      "precio": 7300,
-      "vendidos": 17
-    },
-    {
       "id": 5275,
       "vino": "chacabuco chenin",
       "bodega": "flia falasco",
       "precio": 7350,
       "vendidos": 17
+    },
+    {
+      "id": 5968,
+      "vino": "Finca Las Moras malbec",
+      "bodega": "FINCA LAS MORAS",
+      "precio": 5100,
+      "vendidos": 16
     }
   ],
-  "lastUpdate": "2026-12-07T14:43:02.552Z"
+  "lastUpdate": "2026-12-11T14:40:20.275Z"
 }
