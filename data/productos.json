@@ -4116,7 +4116,7 @@
       "id": 5381,
       "vino": "Trapiche Reserva Varietales - cabernet",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 10250,
+      "precio": 10300,
       "stock": 4,
       "barcode": "7790240094466"
     },
@@ -4124,7 +4124,7 @@
       "id": 5382,
       "vino": "Trapiche Reserva Varietales - malbec",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 10250,
+      "precio": 10300,
       "stock": -4,
       "barcode": "7790240094459"
     },
@@ -4140,7 +4140,7 @@
       "id": 6665,
       "vino": "Trapiche tesoro",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 14950,
+      "precio": 15000,
       "stock": 1,
       "barcode": "7791540053887"
     },
@@ -4684,7 +4684,7 @@
       "id": 5058,
       "vino": "Branca x 750",
       "bodega": "BRANCA",
-      "precio": 25050,
+      "precio": 25100,
       "stock": -30,
       "barcode": "7790290101602"
     },
@@ -7732,7 +7732,7 @@
       "id": 5723,
       "vino": "Santa fe 1L",
       "bodega": "Cervezas Nacionales latas",
-      "precio": 4550,
+      "precio": 4600,
       "stock": -9,
       "barcode": "7793147573744"
     },
@@ -8668,7 +8668,7 @@
       "id": 6105,
       "vino": "Jeez El Abuelo",
       "bodega": "El abuelo",
-      "precio": 8650,
+      "precio": 8700,
       "stock": 2,
       "barcode": "7790119000031"
     },
@@ -8676,7 +8676,7 @@
       "id": 6133,
       "vino": "Marsalla El Abuelo",
       "bodega": "El abuelo",
-      "precio": 8650,
+      "precio": 8700,
       "stock": 18,
       "barcode": "7790119010528"
     },
@@ -9148,7 +9148,7 @@
       "id": 5957,
       "vino": "Dada Fca Las Moras  Caramel",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6950,
+      "precio": 7000,
       "stock": -1,
       "barcode": "7791540999147"
     },
@@ -9156,7 +9156,7 @@
       "id": 5958,
       "vino": "Dada Fca Las Moras 1",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6950,
+      "precio": 7000,
       "stock": 2,
       "barcode": "7791540044502"
     },
@@ -9164,7 +9164,7 @@
       "id": 5959,
       "vino": "Dada Fca Las Moras 2",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6950,
+      "precio": 7000,
       "stock": 21,
       "barcode": "7791540044519"
     },
@@ -9172,7 +9172,7 @@
       "id": 5960,
       "vino": "Dada Fca Las Moras 3",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6950,
+      "precio": 7000,
       "stock": 18,
       "barcode": "7791540044526"
     },
@@ -9180,7 +9180,7 @@
       "id": 5961,
       "vino": "Dada Fca Las Moras 391 caber",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6950,
+      "precio": 7000,
       "stock": 55,
       "barcode": "7791540047855"
     },
@@ -9188,7 +9188,7 @@
       "id": 5962,
       "vino": "Dada Fca Las Moras 391 malb",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6950,
+      "precio": 7000,
       "stock": 29,
       "barcode": "7791540047862"
     },
@@ -9204,7 +9204,7 @@
       "id": 5964,
       "vino": "Dada Fca Las Moras 6 honey",
       "bodega": "FINCA LAS MORAS",
-      "precio": 6950,
+      "precio": 7000,
       "stock": 11,
       "barcode": ""
     },
@@ -9260,7 +9260,7 @@
       "id": 5971,
       "vino": "Los Intocables Black Cabernet",
       "bodega": "FINCA LAS MORAS",
-      "precio": 11150,
+      "precio": 11200,
       "stock": 6,
       "barcode": "7791540049354"
     },
@@ -9268,7 +9268,7 @@
       "id": 5972,
       "vino": "Los Intocables Black Malbec",
       "bodega": "FINCA LAS MORAS",
-      "precio": 11150,
+      "precio": 11200,
       "stock": 11,
       "barcode": "7791540049347"
     },
@@ -9276,7 +9276,7 @@
       "id": 5973,
       "vino": "Los Intocables Blend Syrah Merlot",
       "bodega": "FINCA LAS MORAS",
-      "precio": 11150,
+      "precio": 11200,
       "stock": 8,
       "barcode": "7791540054037"
     },
@@ -9292,7 +9292,7 @@
       "id": 5975,
       "vino": "Los intocables Double Oak ( Azul)",
       "bodega": "FINCA LAS MORAS",
-      "precio": 11150,
+      "precio": 11200,
       "stock": 10,
       "barcode": "7791540999789"
     },
@@ -10540,7 +10540,7 @@
       "id": 6373,
       "vino": "Bautismo  - blend",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 5950,
+      "precio": 6000,
       "stock": 0,
       "barcode": "7791540049927"
     },
@@ -10548,7 +10548,7 @@
       "id": 6374,
       "vino": "Bautismo  - malbec",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 5950,
+      "precio": 6000,
       "stock": 1,
       "barcode": "7791540049910"
     },
@@ -10556,7 +10556,7 @@
       "id": 6375,
       "vino": "Bautismo - rosado",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 5950,
+      "precio": 6000,
       "stock": 6,
       "barcode": "7791540049941"
     },
@@ -10580,7 +10580,7 @@
       "id": 6408,
       "vino": "el que rie ultimo rie mejor",
       "bodega": "LIGA DE LOS ENOLOGOS",
-      "precio": 9550,
+      "precio": 9600,
       "stock": 8,
       "barcode": "7791540052057"
     },
@@ -11956,7 +11956,7 @@
       "id": 6275,
       "vino": "real etiqueta negra",
       "bodega": "SIDRAS",
-      "precio": 5750,
+      "precio": 5800,
       "stock": 0,
       "barcode": "7790119002509"
     },
@@ -13998,5 +13998,5 @@
       "vendidos": 16
     }
   ],
-  "lastUpdate": "2026-12-11T14:40:20.275Z"
+  "lastUpdate": "2026-12-11T14:43:50.271Z"
 }
