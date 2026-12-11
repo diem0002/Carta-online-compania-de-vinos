@@ -9149,7 +9149,7 @@
       "vino": "Dada Fca Las Moras  Caramel",
       "bodega": "FINCA LAS MORAS",
       "precio": 7000,
-      "stock": -1,
+      "stock": 12,
       "barcode": "7791540999147"
     },
     {
@@ -9189,7 +9189,7 @@
       "vino": "Dada Fca Las Moras 391 malb",
       "bodega": "FINCA LAS MORAS",
       "precio": 7000,
-      "stock": 29,
+      "stock": 5,
       "barcode": "7791540047862"
     },
     {
@@ -9237,7 +9237,7 @@
       "vino": "Finca Las Moras malbec",
       "bodega": "FINCA LAS MORAS",
       "precio": 5100,
-      "stock": 13,
+      "stock": 24,
       "barcode": "7790240128598"
     },
     {
@@ -10549,8 +10549,16 @@
       "vino": "Bautismo  - malbec",
       "bodega": "LIGA DE LOS ENOLOGOS",
       "precio": 6000,
-      "stock": 1,
+      "stock": 11,
       "barcode": "7791540049910"
+    },
+    {
+      "id": 6768,
+      "vino": "Bautismo - Cabernet",
+      "bodega": "LIGA DE LOS ENOLOGOS",
+      "precio": 6000,
+      "stock": 0,
+      "barcode": "7790704870223"
     },
     {
       "id": 6375,
@@ -13998,5 +14006,5 @@
       "vendidos": 16
     }
   ],
-  "lastUpdate": "2026-12-11T14:43:50.271Z"
+  "lastUpdate": "2026-12-11T15:29:27.570Z"
 }
