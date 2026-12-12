@@ -1189,7 +1189,7 @@
       "vino": "Soda Fresh 2,25",
       "bodega": "BAGGIO",
       "precio": 1250,
-      "stock": -42,
+      "stock": -44,
       "barcode": "7790036975481"
     },
     {
@@ -1869,7 +1869,7 @@
       "vino": "Luna llena - malbec",
       "bodega": "BODEGA AMBROSIA",
       "precio": 16500,
-      "stock": 19,
+      "stock": 18,
       "barcode": "7798191780117"
     },
     {
@@ -2205,7 +2205,7 @@
       "vino": "Casarena single vineyard Naoki malbec",
       "bodega": "BODEGA CASARENA",
       "precio": 35000,
-      "stock": -2,
+      "stock": -5,
       "barcode": "7798086534375"
     },
     {
@@ -2805,7 +2805,7 @@
       "vino": "Intimo  malbec",
       "bodega": "BODEGA H.CANALE",
       "precio": 8500,
-      "stock": -12,
+      "stock": -13,
       "barcode": "7790805131216"
     },
     {
@@ -3445,7 +3445,7 @@
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 10700,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7790577002165"
     },
     {
@@ -3789,7 +3789,7 @@
       "vino": "Salentein Brut Nature",
       "bodega": "BODEGA SALENTEIN",
       "precio": 15100,
-      "stock": 4,
+      "stock": 3,
       "barcode": "7798074864910"
     },
     {
@@ -3805,7 +3805,7 @@
       "vino": "Salentein Extra brut espumante",
       "bodega": "BODEGA SALENTEIN",
       "precio": 13800,
-      "stock": 13,
+      "stock": 11,
       "barcode": "7798074864972"
     },
     {
@@ -4685,7 +4685,7 @@
       "vino": "Branca x 750",
       "bodega": "BRANCA",
       "precio": 25100,
-      "stock": -30,
+      "stock": -31,
       "barcode": "7790290101602"
     },
     {
@@ -5605,7 +5605,7 @@
       "vino": "Las perdices PARTRIDGE red blend",
       "bodega": "Bodega Las Perdices",
       "precio": 6000,
-      "stock": 4,
+      "stock": 2,
       "barcode": "7798123972115"
     },
     {
@@ -6005,7 +6005,7 @@
       "vino": "Cocodrilo",
       "bodega": "Bodega Viñas de Cobos",
       "precio": 44500,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7798145140424"
     },
     {
@@ -6677,7 +6677,7 @@
       "vino": "Gancia S/Alc 6x473",
       "bodega": "CEO",
       "precio": 2100,
-      "stock": -97,
+      "stock": -105,
       "barcode": "7790950147926"
     },
     {
@@ -6885,7 +6885,7 @@
       "vino": "Coca Cola 1,5",
       "bodega": "COCA COLA",
       "precio": 4800,
-      "stock": -61,
+      "stock": -63,
       "barcode": "7790895000430"
     },
     {
@@ -6901,7 +6901,7 @@
       "vino": "Coca Cola 2,25 S/Az",
       "bodega": "COCA COLA",
       "precio": 6420,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7790895067570"
     },
     {
@@ -6997,7 +6997,7 @@
       "vino": "Schwepps pomelo",
       "bodega": "COCA COLA",
       "precio": 4800,
-      "stock": -28,
+      "stock": -29,
       "barcode": "7790895010088"
     },
     {
@@ -7037,7 +7037,7 @@
       "vino": "Sprite retornable",
       "bodega": "COCA COLA",
       "precio": 4450,
-      "stock": -4,
+      "stock": -5,
       "barcode": "7790895000225"
     },
     {
@@ -7413,7 +7413,7 @@
       "vino": "Amstel Lager",
       "bodega": "Cervezas Nacionales latas",
       "precio": 2750,
-      "stock": -7,
+      "stock": -11,
       "barcode": "7793147573546"
     },
     {
@@ -7477,7 +7477,7 @@
       "vino": "Corona x 330",
       "bodega": "Cervezas Nacionales latas",
       "precio": 4100,
-      "stock": 11,
+      "stock": -7,
       "barcode": "7792798003709"
     },
     {
@@ -7493,7 +7493,7 @@
       "vino": "Corona x 710",
       "bodega": "Cervezas Nacionales latas",
       "precio": 6500,
-      "stock": 2,
+      "stock": -1,
       "barcode": "7792798003716"
     },
     {
@@ -7837,7 +7837,7 @@
       "vino": "cerveza 361 x750",
       "bodega": "Cervezas Nacionales latas",
       "precio": 2400,
-      "stock": -15,
+      "stock": -16,
       "barcode": "7798054013697"
     },
     {
@@ -8045,7 +8045,7 @@
       "vino": "DAMAJUANA Crotta x 5Lts Tinto",
       "bodega": "Crotta",
       "precio": 13100,
-      "stock": 28,
+      "stock": 26,
       "barcode": "7794068000012"
     },
     {
@@ -8181,7 +8181,7 @@
       "vino": "Aceitunas - descarozadas",
       "bodega": "ENCURTIDOS VANOLI",
       "precio": 4050,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7790127000276"
     },
     {
@@ -9461,7 +9461,7 @@
       "vino": "mani 200g",
       "bodega": "FRUTOS SECOS",
       "precio": 2200,
-      "stock": -27,
+      "stock": -28,
       "barcode": "66"
     },
     {
@@ -9741,7 +9741,7 @@
       "vino": "Alfajor toddy Mousse blanco",
       "bodega": "Georgalos",
       "precio": 1100,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7790380023630"
     },
     {
@@ -9749,7 +9749,7 @@
       "vino": "Alfajor toddy mousse",
       "bodega": "Georgalos",
       "precio": 1100,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7790380023579"
     },
     {
@@ -9829,7 +9829,7 @@
       "vino": "Bombon full mani",
       "bodega": "Georgalos",
       "precio": 380,
-      "stock": -5,
+      "stock": -6,
       "barcode": "77969347"
     },
     {
@@ -10101,7 +10101,7 @@
       "vino": "Distinto se nace",
       "bodega": "Huella pampa wines",
       "precio": 4100,
-      "stock": -28,
+      "stock": -30,
       "barcode": "8436613745076"
     },
     {
@@ -10557,7 +10557,7 @@
       "vino": "Bautismo - Cabernet",
       "bodega": "LIGA DE LOS ENOLOGOS",
       "precio": 6000,
-      "stock": 0,
+      "stock": 12,
       "barcode": "7790704870223"
     },
     {
@@ -10725,7 +10725,7 @@
       "vino": "El cazador",
       "bodega": "MASCOTA",
       "precio": 5900,
-      "stock": 13,
+      "stock": -23,
       "barcode": "7790762754107"
     },
     {
@@ -10781,7 +10781,7 @@
       "vino": "Gaseosas Mocoreta Lima",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -47,
+      "stock": -48,
       "barcode": "7790036004600"
     },
     {
@@ -10805,7 +10805,7 @@
       "vino": "Gaseosas Mocoreta Pomelo",
       "bodega": "MOCORETA",
       "precio": 2000,
-      "stock": -66,
+      "stock": -68,
       "barcode": "7790036004594"
     },
     {
@@ -11836,7 +11836,7 @@
       "id": 6035,
       "vino": "Mirinda manzana",
       "bodega": "RAVSA",
-      "precio": 3060,
+      "precio": 3270,
       "stock": -8,
       "barcode": "7791813423317"
     },
@@ -11909,7 +11909,7 @@
       "vino": "Soda sifon",
       "bodega": "SECO",
       "precio": 1650,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7792758372432"
     },
     {
@@ -12597,7 +12597,7 @@
       "vino": "Doña Paula Blue",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8400,
-      "stock": 34,
+      "stock": 33,
       "barcode": "7798090163073"
     },
     {
@@ -13809,6 +13809,14 @@
       "barcode": "8412598007767"
     },
     {
+      "id": 6769,
+      "vino": "Amstel Lager x 1lt",
+      "bodega": "cervezas ",
+      "precio": 4700,
+      "stock": 0,
+      "barcode": "7793147573591"
+    },
+    {
       "id": 6597,
       "vino": "Michelob x275",
       "bodega": "cervezas nacionales",
@@ -13971,11 +13979,18 @@
   ],
   "destacados": [
     {
+      "id": 6625,
+      "vino": "El cazador",
+      "bodega": "MASCOTA",
+      "precio": 5900,
+      "vendidos": 37
+    },
+    {
       "id": 5314,
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 10700,
-      "vendidos": 26
+      "vendidos": 27
     },
     {
       "id": 5332,
@@ -13997,14 +14012,7 @@
       "bodega": "flia falasco",
       "precio": 7350,
       "vendidos": 17
-    },
-    {
-      "id": 5968,
-      "vino": "Finca Las Moras malbec",
-      "bodega": "FINCA LAS MORAS",
-      "precio": 5100,
-      "vendidos": 16
     }
   ],
-  "lastUpdate": "2026-12-11T15:29:27.570Z"
+  "lastUpdate": "2026-12-12T12:49:39.890Z"
 }
