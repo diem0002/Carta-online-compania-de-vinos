@@ -469,7 +469,7 @@
       "vino": "crujitas jamon serrano",
       "bodega": "9 de oro",
       "precio": 1200,
-      "stock": -8,
+      "stock": -9,
       "barcode": "7792180146137"
     },
     {
@@ -1029,7 +1029,7 @@
       "vino": "Agua Saborizada x1,5 limone",
       "bodega": "BAGGIO",
       "precio": 1600,
-      "stock": -20,
+      "stock": -22,
       "barcode": "7790036008974"
     },
     {
@@ -1189,7 +1189,7 @@
       "vino": "Soda Fresh 2,25",
       "bodega": "BAGGIO",
       "precio": 1250,
-      "stock": -46,
+      "stock": -47,
       "barcode": "7790036975481"
     },
     {
@@ -3341,7 +3341,7 @@
       "vino": "Encuentro varietales - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 15800,
-      "stock": 14,
+      "stock": 13,
       "barcode": "7790577006101"
     },
     {
@@ -3445,7 +3445,7 @@
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 10700,
-      "stock": -3,
+      "stock": -4,
       "barcode": "7790577002165"
     },
     {
@@ -3485,7 +3485,7 @@
       "vino": "Trumpeter Reserva - doux blanco",
       "bodega": "BODEGA RUTINI",
       "precio": 13800,
-      "stock": 11,
+      "stock": 10,
       "barcode": "7790577042802"
     },
     {
@@ -3493,7 +3493,7 @@
       "vino": "Trumpeter brut nature",
       "bodega": "BODEGA RUTINI",
       "precio": 14900,
-      "stock": 10,
+      "stock": 6,
       "barcode": "7790577040020"
     },
     {
@@ -3789,7 +3789,7 @@
       "vino": "Salentein Brut Nature",
       "bodega": "BODEGA SALENTEIN",
       "precio": 15100,
-      "stock": 3,
+      "stock": 1,
       "barcode": "7798074864910"
     },
     {
@@ -3797,7 +3797,7 @@
       "vino": "Salentein Brut rose espumante",
       "bodega": "BODEGA SALENTEIN",
       "precio": 15100,
-      "stock": 42,
+      "stock": 36,
       "barcode": "7798074864996"
     },
     {
@@ -4485,7 +4485,7 @@
       "vino": "Santa Julia tinto Dulce",
       "bodega": "BODEGA ZUCCARDI",
       "precio": 6700,
-      "stock": 108,
+      "stock": 107,
       "barcode": "7791728248265"
     },
     {
@@ -4693,7 +4693,7 @@
       "vino": "Branca x1000",
       "bodega": "BRANCA",
       "precio": 28100,
-      "stock": -4,
+      "stock": -5,
       "barcode": "7790290000523"
     },
     {
@@ -5581,7 +5581,7 @@
       "vino": "Las perdices Bag in box duo",
       "bodega": "Bodega Las Perdices",
       "precio": 28500,
-      "stock": 12,
+      "stock": 8,
       "barcode": "7798123974539"
     },
     {
@@ -6493,7 +6493,7 @@
       "vino": "Nicasia cabernet",
       "bodega": "CATENA ZAPATA",
       "precio": 10600,
-      "stock": 34,
+      "stock": 28,
       "barcode": "7794450000156"
     },
     {
@@ -6501,7 +6501,7 @@
       "vino": "Nicasia malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 10600,
-      "stock": 10,
+      "stock": -2,
       "barcode": "7794450000149"
     },
     {
@@ -7357,7 +7357,7 @@
       "vino": "Orange",
       "bodega": "Cervezas Importadas latas",
       "precio": 5200,
-      "stock": -1,
+      "stock": -2,
       "barcode": "8725000174958"
     },
     {
@@ -7749,7 +7749,7 @@
       "vino": "Schneider limon",
       "bodega": "Cervezas Nacionales latas",
       "precio": 2500,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7793147574222"
     },
     {
@@ -8045,7 +8045,7 @@
       "vino": "DAMAJUANA Crotta x 5Lts Tinto",
       "bodega": "Crotta",
       "precio": 13100,
-      "stock": 26,
+      "stock": 25,
       "barcode": "7794068000012"
     },
     {
@@ -8981,7 +8981,7 @@
       "vino": "Estuche Whisky Nihuil x2",
       "bodega": "Estuches cerveza",
       "precio": 18000,
-      "stock": -1,
+      "stock": -2,
       "barcode": "24"
     },
     {
@@ -10805,7 +10805,7 @@
       "vino": "Gaseosas Mocoreta Pomelo",
       "bodega": "MOCORETA",
       "precio": 2100,
-      "stock": -70,
+      "stock": -73,
       "barcode": "7790036004594"
     },
     {
@@ -10892,7 +10892,7 @@
       "id": 6170,
       "vino": "Cordero piel de lobo - cabernet",
       "bodega": "Mosquita muerta",
-      "precio": 4900,
+      "precio": 5200,
       "stock": -2,
       "barcode": "7798159948856"
     },
@@ -10900,7 +10900,7 @@
       "id": 6171,
       "vino": "Cordero piel de lobo - malbec",
       "bodega": "Mosquita muerta",
-      "precio": 4900,
+      "precio": 5200,
       "stock": 0,
       "barcode": "7798353194653"
     },
@@ -10908,7 +10908,7 @@
       "id": 6172,
       "vino": "Cordero piel de lobo - rosado",
       "bodega": "Mosquita muerta",
-      "precio": 4900,
+      "precio": 5200,
       "stock": 0,
       "barcode": "7798353190426"
     },
@@ -10972,7 +10972,7 @@
       "id": 5908,
       "vino": "Perro Callejero Extra Brut Rose espumante",
       "bodega": "Mosquita muerta",
-      "precio": 7250,
+      "precio": 8500,
       "stock": 0,
       "barcode": "7798353194912"
     },
@@ -11445,7 +11445,7 @@
       "vino": "Emilia rose coktail",
       "bodega": "Nieto Senetiner",
       "precio": 9900,
-      "stock": 31,
+      "stock": 30,
       "barcode": "7790070764027"
     },
     {
@@ -11509,7 +11509,7 @@
       "vino": "Nieto Senetiner B.Nat  espumante",
       "bodega": "Nieto Senetiner",
       "precio": 13800,
-      "stock": 18,
+      "stock": -8,
       "barcode": "7790070761026"
     },
     {
@@ -11909,7 +11909,7 @@
       "vino": "Soda sifon",
       "bodega": "SECO",
       "precio": 1650,
-      "stock": -3,
+      "stock": -5,
       "barcode": "7792758372432"
     },
     {
@@ -11933,7 +11933,7 @@
       "vino": "Sidra 1888 Rosada",
       "bodega": "SIDRAS",
       "precio": 11300,
-      "stock": -3,
+      "stock": 12,
       "barcode": "7790119010474"
     },
     {
@@ -11949,7 +11949,7 @@
       "vino": "Sidra 1888 x 750",
       "bodega": "SIDRAS",
       "precio": 10550,
-      "stock": -9,
+      "stock": -6,
       "barcode": "7790119002370"
     },
     {
@@ -12412,7 +12412,7 @@
       "id": 6735,
       "vino": "Van Kiff chocolate",
       "bodega": "Todo Puros",
-      "precio": 8700,
+      "precio": 10500,
       "stock": -1,
       "barcode": "7798100200354"
     },
@@ -12420,7 +12420,7 @@
       "id": 6733,
       "vino": "Van Kiff natural",
       "bodega": "Todo Puros",
-      "precio": 8700,
+      "precio": 10500,
       "stock": -1,
       "barcode": "7798100200330"
     },
@@ -12428,7 +12428,7 @@
       "id": 6734,
       "vino": "Van Kiff vainilla",
       "bodega": "Todo Puros",
-      "precio": 8700,
+      "precio": 10500,
       "stock": -1,
       "barcode": "7798100200361"
     },
@@ -13085,7 +13085,7 @@
       "vino": "Buchanan´s",
       "bodega": "WHISKYS IMPORTADOS",
       "precio": 71800,
-      "stock": -1,
+      "stock": -2,
       "barcode": "50196388"
     },
     {
@@ -13990,7 +13990,14 @@
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 10700,
-      "vendidos": 27
+      "vendidos": 28
+    },
+    {
+      "id": 5901,
+      "vino": "Nieto Senetiner B.Nat  espumante",
+      "bodega": "Nieto Senetiner",
+      "precio": 13800,
+      "vendidos": 26
     },
     {
       "id": 5332,
@@ -14005,14 +14012,7 @@
       "bodega": "BODEGA LA CAROYENSE",
       "precio": 4600,
       "vendidos": 18
-    },
-    {
-      "id": 5527,
-      "vino": "Las Perdices bag in box x3L",
-      "bodega": "Bodega Las Perdices",
-      "precio": 25700,
-      "vendidos": 16
     }
   ],
-  "lastUpdate": "2026-12-14T23:24:12.610Z"
+  "lastUpdate": "2026-12-16T15:56:38.411Z"
 }
