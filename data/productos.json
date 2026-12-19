@@ -1141,7 +1141,7 @@
       "vino": "Agua Saborizada x1,5 pomelo s/a",
       "bodega": "BAGGIO",
       "precio": 1600,
-      "stock": -17,
+      "stock": -18,
       "barcode": "7790036974729"
     },
     {
@@ -1237,7 +1237,7 @@
       "vino": "Soda Fresh 2,25",
       "bodega": "BAGGIO",
       "precio": 1250,
-      "stock": -51,
+      "stock": -52,
       "barcode": "7790036975481"
     },
     {
@@ -2333,7 +2333,7 @@
       "vino": "Baron B B.Nat",
       "bodega": "BODEGA CHANDON",
       "precio": 52400,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7790975194431"
     },
     {
@@ -2941,7 +2941,7 @@
       "vino": "Viña de Caroya Amabile x1250",
       "bodega": "BODEGA LA CAROYENSE",
       "precio": 6550,
-      "stock": 8,
+      "stock": 7,
       "barcode": "7798089430414"
     },
     {
@@ -3837,7 +3837,7 @@
       "vino": "Salentein Brut Nature",
       "bodega": "BODEGA SALENTEIN",
       "precio": 15100,
-      "stock": 1,
+      "stock": 0,
       "barcode": "7798074864910"
     },
     {
@@ -3901,7 +3901,7 @@
       "vino": "Salentein doux",
       "bodega": "BODEGA SALENTEIN",
       "precio": 14800,
-      "stock": 11,
+      "stock": 10,
       "barcode": "7798074864514"
     },
     {
@@ -5541,7 +5541,7 @@
       "vino": "Las Perdices PARTRIDGE Bag In Box",
       "bodega": "Bodega Las Perdices",
       "precio": 18000,
-      "stock": 0,
+      "stock": -2,
       "barcode": "7798123974515"
     },
     {
@@ -6797,7 +6797,7 @@
       "vino": "Cigarro Candelight corona sumatra (caja madera)",
       "bodega": "CIGARROS",
       "precio": 4500,
-      "stock": 25,
+      "stock": 24,
       "barcode": ""
     },
     {
@@ -6941,7 +6941,7 @@
       "vino": "Coca Cola 2,25",
       "bodega": "COCA COLA",
       "precio": 6650,
-      "stock": -13,
+      "stock": -14,
       "barcode": "7790895000997"
     },
     {
@@ -6989,7 +6989,7 @@
       "vino": "Coca Cola vidrio",
       "bodega": "COCA COLA",
       "precio": 3300,
-      "stock": -16,
+      "stock": -18,
       "barcode": "7790895005374"
     },
     {
@@ -7309,7 +7309,7 @@
       "vino": "Estrella Galicia x 473",
       "bodega": "Cervezas Importadas latas",
       "precio": 3400,
-      "stock": -22,
+      "stock": -24,
       "barcode": "7898953990157"
     },
     {
@@ -7869,7 +7869,7 @@
       "vino": "cerveza 361 x1L",
       "bodega": "Cervezas Nacionales latas",
       "precio": 2250,
-      "stock": -2,
+      "stock": -8,
       "barcode": "7798054012980"
     },
     {
@@ -7949,7 +7949,7 @@
       "vino": "Colon Frutos Rojos",
       "bodega": "Colon",
       "precio": 7700,
-      "stock": 7,
+      "stock": 6,
       "barcode": "7790168904663"
     },
     {
@@ -9661,7 +9661,7 @@
       "vino": "Pandulce Fruticolor con fruta",
       "bodega": "Fruticolor",
       "precio": 2700,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7791708001842"
     },
     {
@@ -10813,7 +10813,7 @@
       "vino": "Gaseosas Mocoreta Citrus",
       "bodega": "MOCORETA",
       "precio": 2100,
-      "stock": -18,
+      "stock": -19,
       "barcode": "7790036976280"
     },
     {
@@ -10829,7 +10829,7 @@
       "vino": "Gaseosas Mocoreta Lima",
       "bodega": "MOCORETA",
       "precio": 2100,
-      "stock": -50,
+      "stock": -51,
       "barcode": "7790036004600"
     },
     {
@@ -10845,7 +10845,7 @@
       "vino": "Gaseosas Mocoreta Naranja",
       "bodega": "MOCORETA",
       "precio": 2100,
-      "stock": -32,
+      "stock": -33,
       "barcode": "7790036004587"
     },
     {
@@ -10853,7 +10853,7 @@
       "vino": "Gaseosas Mocoreta Pomelo",
       "bodega": "MOCORETA",
       "precio": 2100,
-      "stock": -75,
+      "stock": -76,
       "barcode": "7790036004594"
     },
     {
@@ -10861,7 +10861,7 @@
       "vino": "Gaseosas Mocoreta Pomelo Rosado",
       "bodega": "MOCORETA",
       "precio": 2100,
-      "stock": 39,
+      "stock": 38,
       "barcode": "7790036105956"
     },
     {
@@ -10885,7 +10885,7 @@
       "vino": "Abrasado Historic blend malbec bonarda",
       "bodega": "Mosquita muerta",
       "precio": 5900,
-      "stock": -1,
+      "stock": -3,
       "barcode": "7798159947422"
     },
     {
@@ -11453,7 +11453,7 @@
       "vino": "Emilia Extra Brut espumante",
       "bodega": "Nieto Senetiner",
       "precio": 10600,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7793440002194"
     },
     {
@@ -12549,7 +12549,7 @@
       "vino": "Doña Paula  - Malbec",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8400,
-      "stock": 54,
+      "stock": 53,
       "barcode": "7798090160065"
     },
     {
@@ -12717,7 +12717,7 @@
       "vino": "Pandulce Venezia chip choco",
       "bodega": "Venezia",
       "precio": 3200,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7791708717316"
     },
     {
@@ -14062,5 +14062,5 @@
       "vendidos": 20
     }
   ],
-  "lastUpdate": "2026-12-19T13:53:12.228Z"
+  "lastUpdate": "2026-12-19T15:54:55.150Z"
 }
