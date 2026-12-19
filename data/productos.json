@@ -305,6 +305,14 @@
       "barcode": ""
     },
     {
+      "id": 6775,
+      "vino": "Sidra1930 Pera",
+      "bodega": "SIDRAS",
+      "precio": 11900,
+      "stock": 0,
+      "barcode": "7790154008122"
+    },
+    {
       "id": 6696,
       "vino": "Ultima Carta",
       "bodega": "Vinos",
@@ -3397,7 +3405,7 @@
       "vino": "Rutini Cabernet",
       "bodega": "BODEGA RUTINI",
       "precio": 29500,
-      "stock": 22,
+      "stock": 21,
       "barcode": "7790577003711"
     },
     {
@@ -3437,7 +3445,7 @@
       "vino": "Rutini Merlot",
       "bodega": "BODEGA RUTINI",
       "precio": 22500,
-      "stock": 22,
+      "stock": 21,
       "barcode": "7790577000840"
     },
     {
@@ -8165,7 +8173,7 @@
       "vino": "Patero Crotta x 1125",
       "bodega": "Crotta",
       "precio": 4500,
-      "stock": 9,
+      "stock": 8,
       "barcode": "7794068000975"
     },
     {
@@ -14054,5 +14062,5 @@
       "vendidos": 20
     }
   ],
-  "lastUpdate": "2026-12-19T13:09:33.100Z"
+  "lastUpdate": "2026-12-19T13:53:12.228Z"
 }
