@@ -124,7 +124,7 @@
       "id": 6522,
       "vino": "Promo Gancia",
       "bodega": "Promos",
-      "precio": 13500,
+      "precio": 13900,
       "stock": 0,
       "barcode": ""
     },
@@ -797,7 +797,7 @@
       "vino": "Cinzano Rosso",
       "bodega": "APERITIVOS",
       "precio": 8900,
-      "stock": -6,
+      "stock": -7,
       "barcode": "7791200200552"
     },
     {
@@ -1213,7 +1213,7 @@
       "vino": "Pronto baggio multifrutal",
       "bodega": "BAGGIO",
       "precio": 2200,
-      "stock": 2,
+      "stock": -1,
       "barcode": "7790036000466"
     },
     {
@@ -1245,7 +1245,7 @@
       "vino": "baggio exprimido",
       "bodega": "BAGGIO",
       "precio": 3500,
-      "stock": -6,
+      "stock": -9,
       "barcode": "7790036976488"
     },
     {
@@ -1261,7 +1261,7 @@
       "vino": "Absolut Vodka",
       "bodega": "BEBIDAS FUERTES",
       "precio": 28400,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7312040017010"
     },
     {
@@ -3493,7 +3493,7 @@
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 10700,
-      "stock": -5,
+      "stock": -6,
       "barcode": "7790577002165"
     },
     {
@@ -6725,7 +6725,7 @@
       "vino": "Gancia S/Alc 6x473",
       "bodega": "CEO",
       "precio": 2250,
-      "stock": -2,
+      "stock": -8,
       "barcode": "7790950147926"
     },
     {
@@ -6893,7 +6893,7 @@
       "vino": "Cigarro corona fran de miranda(azul dinamarca)",
       "bodega": "CIGARROS",
       "precio": 6800,
-      "stock": 4,
+      "stock": 2,
       "barcode": ""
     },
     {
@@ -7541,7 +7541,7 @@
       "vino": "Corona x 710",
       "bodega": "Cervezas Nacionales latas",
       "precio": 6500,
-      "stock": -4,
+      "stock": -6,
       "barcode": "7792798003716"
     },
     {
@@ -7877,7 +7877,7 @@
       "vino": "cerveza 361 x473",
       "bodega": "Cervezas Nacionales latas",
       "precio": 1500,
-      "stock": -11,
+      "stock": -12,
       "barcode": "7798054013291"
     },
     {
@@ -9445,7 +9445,7 @@
       "vino": "Fabre Montmayou Terrunio Reserva Malbec",
       "bodega": "FRATELLI BRANCA",
       "precio": 11000,
-      "stock": -25,
+      "stock": -26,
       "barcode": "7798000213515"
     },
     {
@@ -10101,7 +10101,7 @@
       "vino": "Pasas con chocolate",
       "bodega": "Golosinas",
       "precio": 2950,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7790380037774"
     },
     {
@@ -10109,7 +10109,7 @@
       "vino": "Gordo Motoneta",
       "bodega": "Gordo motoneta garage wines",
       "precio": 4900,
-      "stock": -9,
+      "stock": -10,
       "barcode": "7798366220028"
     },
     {
@@ -11421,7 +11421,7 @@
       "vino": "Emilia  - malbec",
       "bodega": "Nieto Senetiner",
       "precio": 7300,
-      "stock": 42,
+      "stock": 40,
       "barcode": "7790070760722"
     },
     {
@@ -11909,7 +11909,7 @@
       "vino": "Paso de los toros tonica",
       "bodega": "RAVSA",
       "precio": 3950,
-      "stock": -8,
+      "stock": -9,
       "barcode": "7791813421368"
     },
     {
@@ -12301,7 +12301,7 @@
       "vino": "Encendedor magiclic serpiente",
       "bodega": "Todo Puros",
       "precio": 8800,
-      "stock": 0,
+      "stock": -1,
       "barcode": "6954220703521"
     },
     {
@@ -12645,7 +12645,7 @@
       "vino": "Doña Paula Blue",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8400,
-      "stock": 33,
+      "stock": 31,
       "barcode": "7798090163073"
     },
     {
@@ -14062,5 +14062,5 @@
       "vendidos": 20
     }
   ],
-  "lastUpdate": "2026-12-19T15:54:55.150Z"
+  "lastUpdate": "2026-12-20T13:19:57.241Z"
 }
