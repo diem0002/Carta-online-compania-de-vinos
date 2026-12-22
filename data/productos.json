@@ -301,7 +301,7 @@
       "vino": "Sidra1930 Pera",
       "bodega": "SIDRAS",
       "precio": 11900,
-      "stock": 0,
+      "stock": -6,
       "barcode": "7790154008122"
     },
     {
@@ -1029,7 +1029,7 @@
       "vino": "Agua   x1.5",
       "bodega": "BAGGIO",
       "precio": 1150,
-      "stock": -23,
+      "stock": -24,
       "barcode": "7790036974514"
     },
     {
@@ -1629,7 +1629,7 @@
       "vino": "Grapa valleviejo",
       "bodega": "BEBIDAS FUERTES",
       "precio": 9400,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7790260008016"
     },
     {
@@ -2341,7 +2341,7 @@
       "vino": "Chandon Brut rose espumante",
       "bodega": "BODEGA CHANDON",
       "precio": 22100,
-      "stock": -3,
+      "stock": -4,
       "barcode": "7790975198590"
     },
     {
@@ -3325,7 +3325,7 @@
       "vino": "Bodega Privada Exta  Brut  espumante",
       "bodega": "BODEGA RPB.S.A",
       "precio": 9980,
-      "stock": 0,
+      "stock": -6,
       "barcode": "7790036004921"
     },
     {
@@ -3845,7 +3845,7 @@
       "vino": "Salentein Extra brut espumante",
       "bodega": "BODEGA SALENTEIN",
       "precio": 13800,
-      "stock": 10,
+      "stock": 34,
       "barcode": "7798074864972"
     },
     {
@@ -3909,7 +3909,7 @@
       "vino": "Salentein x 1 Bot ESTUCHE",
       "bodega": "BODEGA SALENTEIN",
       "precio": 14500,
-      "stock": 5,
+      "stock": 17,
       "barcode": ""
     },
     {
@@ -4261,7 +4261,7 @@
       "vino": "Piatelli reserva - malbec salta",
       "bodega": "BODEGA VISTALBA",
       "precio": 13800,
-      "stock": 53,
+      "stock": 51,
       "barcode": "7798124010243"
     },
     {
@@ -4725,7 +4725,7 @@
       "vino": "Branca x 750",
       "bodega": "BRANCA",
       "precio": 20700,
-      "stock": -32,
+      "stock": -34,
       "barcode": "7790290101602"
     },
     {
@@ -5533,7 +5533,7 @@
       "vino": "Las Perdices PARTRIDGE Bag In Box",
       "bodega": "Bodega Las Perdices",
       "precio": 18000,
-      "stock": 21,
+      "stock": 20,
       "barcode": "7798123974515"
     },
     {
@@ -6797,7 +6797,7 @@
       "vino": "Cigarro Candelight corona sumatra (caja madera)",
       "bodega": "CIGARROS",
       "precio": 4500,
-      "stock": 24,
+      "stock": 23,
       "barcode": ""
     },
     {
@@ -6989,7 +6989,7 @@
       "vino": "Coca Cola vidrio",
       "bodega": "COCA COLA",
       "precio": 3300,
-      "stock": -19,
+      "stock": -21,
       "barcode": "7790895005374"
     },
     {
@@ -8093,7 +8093,7 @@
       "vino": "DAMAJUANA Crotta x 5Lts Tinto",
       "bodega": "Crotta",
       "precio": 13100,
-      "stock": 22,
+      "stock": 21,
       "barcode": "7794068000012"
     },
     {
@@ -10181,7 +10181,7 @@
       "vino": "Finca Gabriel dulce blanco",
       "bodega": "JORGE RUBIO",
       "precio": 6600,
-      "stock": -22,
+      "stock": -23,
       "barcode": "7798112631306"
     },
     {
@@ -10413,7 +10413,7 @@
       "vino": "Baileys x750",
       "bodega": "LICORES",
       "precio": 36850,
-      "stock": -1,
+      "stock": -2,
       "barcode": "5011013100132"
     },
     {
@@ -10853,7 +10853,7 @@
       "vino": "Gaseosas Mocoreta Naranja",
       "bodega": "MOCORETA",
       "precio": 2100,
-      "stock": -33,
+      "stock": -35,
       "barcode": "7790036004587"
     },
     {
@@ -14070,5 +14070,5 @@
       "vendidos": 20
     }
   ],
-  "lastUpdate": "2026-12-22T01:12:51.586Z"
+  "lastUpdate": "2026-12-22T15:57:47.286Z"
 }
