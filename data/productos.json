@@ -813,7 +813,7 @@
       "vino": "Gancia x 1lt",
       "bodega": "APERITIVOS",
       "precio": 8800,
-      "stock": -11,
+      "stock": -12,
       "barcode": "7790950000160"
     },
     {
@@ -1037,7 +1037,7 @@
       "vino": "Agua Bidon Fresh",
       "bodega": "BAGGIO",
       "precio": 2850,
-      "stock": 2,
+      "stock": 1,
       "barcode": "7790036975566"
     },
     {
@@ -2341,7 +2341,7 @@
       "vino": "Chandon Brut rose espumante",
       "bodega": "BODEGA CHANDON",
       "precio": 22100,
-      "stock": -4,
+      "stock": -5,
       "barcode": "7790975198590"
     },
     {
@@ -2365,7 +2365,7 @@
       "vino": "Chandon demisec espumante",
       "bodega": "BODEGA CHANDON",
       "precio": 20700,
-      "stock": -1,
+      "stock": -5,
       "barcode": "7790975198637"
     },
     {
@@ -3405,7 +3405,7 @@
       "vino": "Rutini Cabernet / Malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 19300,
-      "stock": 68,
+      "stock": 67,
       "barcode": "7790577001663"
     },
     {
@@ -3781,7 +3781,7 @@
       "vino": "Salentein  - cabernet",
       "bodega": "BODEGA SALENTEIN",
       "precio": 12300,
-      "stock": 40,
+      "stock": 34,
       "barcode": "7798074860349"
     },
     {
@@ -4261,7 +4261,7 @@
       "vino": "Piatelli reserva - malbec salta",
       "bodega": "BODEGA VISTALBA",
       "precio": 13800,
-      "stock": 51,
+      "stock": 50,
       "barcode": "7798124010243"
     },
     {
@@ -4733,7 +4733,7 @@
       "vino": "Branca x1000",
       "bodega": "BRANCA",
       "precio": 28100,
-      "stock": -5,
+      "stock": -6,
       "barcode": "7790290000523"
     },
     {
@@ -5445,7 +5445,7 @@
       "vino": "Las Perdices  - Sauvignon Blanc",
       "bodega": "Bodega Las Perdices",
       "precio": 9050,
-      "stock": 14,
+      "stock": 13,
       "barcode": "7798123970166"
     },
     {
@@ -6421,7 +6421,7 @@
       "vino": "DV Malbec Malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 22600,
-      "stock": 48,
+      "stock": 47,
       "barcode": "7794450090096"
     },
     {
@@ -6941,7 +6941,7 @@
       "vino": "Coca Cola 2,25",
       "bodega": "COCA COLA",
       "precio": 6650,
-      "stock": -17,
+      "stock": -23,
       "barcode": "7790895000997"
     },
     {
@@ -7077,7 +7077,7 @@
       "vino": "Sprite 2,25",
       "bodega": "COCA COLA",
       "precio": 6650,
-      "stock": -5,
+      "stock": -6,
       "barcode": "7790895001000"
     },
     {
@@ -7525,7 +7525,7 @@
       "vino": "Corona x 330",
       "bodega": "Cervezas Nacionales latas",
       "precio": 4100,
-      "stock": -7,
+      "stock": -19,
       "barcode": "7792798003709"
     },
     {
@@ -8533,7 +8533,7 @@
       "vino": "Estuche x 1 copas barone de vino",
       "bodega": "ESTUCHES CON COPAS",
       "precio": 16500,
-      "stock": -1,
+      "stock": -2,
       "barcode": ""
     },
     {
@@ -10756,7 +10756,7 @@
       "id": 6564,
       "vino": "Felix Lavaque blend (malbec - tannat)",
       "bodega": "Lavaque",
-      "precio": 28100,
+      "precio": 28600,
       "stock": -1,
       "barcode": "7798260190168"
     },
@@ -10764,7 +10764,7 @@
       "id": 6675,
       "vino": "Vallisto Malbec",
       "bodega": "Lavaque",
-      "precio": 13250,
+      "precio": 13600,
       "stock": 0,
       "barcode": "7798260190113"
     },
@@ -10772,7 +10772,7 @@
       "id": 6676,
       "vino": "Vallisto Rosado",
       "bodega": "Lavaque",
-      "precio": 13250,
+      "precio": 15800,
       "stock": 0,
       "barcode": "7798260190885"
     },
@@ -10780,7 +10780,7 @@
       "id": 6674,
       "vino": "Vallisto Tannat extremo",
       "bodega": "Lavaque",
-      "precio": 13250,
+      "precio": 15800,
       "stock": -1,
       "barcode": "7798260190267"
     },
@@ -10941,7 +10941,7 @@
       "vino": "Cordero  espumante dulce espumante dulce",
       "bodega": "Mosquita muerta",
       "precio": 8500,
-      "stock": -2,
+      "stock": -5,
       "barcode": "7798353192246"
     },
     {
@@ -11037,7 +11037,7 @@
       "vino": "Perro Callejero Extra Brut Rose espumante",
       "bodega": "Mosquita muerta",
       "precio": 8500,
-      "stock": -1,
+      "stock": -7,
       "barcode": "7798353194912"
     },
     {
@@ -12597,7 +12597,7 @@
       "vino": "Doña Paula  - S.Blanc",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8400,
-      "stock": 2,
+      "stock": 1,
       "barcode": "7798090160935"
     },
     {
@@ -13756,7 +13756,7 @@
       "id": 6498,
       "vino": "set botella x3",
       "bodega": "accesorios",
-      "precio": 16000,
+      "precio": 18000,
       "stock": 0,
       "barcode": ""
     },
@@ -13772,7 +13772,7 @@
       "id": 6500,
       "vino": "set carton + 4 accesorios (1)",
       "bodega": "accesorios",
-      "precio": 15000,
+      "precio": 19000,
       "stock": 0,
       "barcode": ""
     },
@@ -13780,7 +13780,7 @@
       "id": 6501,
       "vino": "set carton + 4 accesorios (2)",
       "bodega": "accesorios",
-      "precio": 14000,
+      "precio": 19000,
       "stock": 0,
       "barcode": ""
     },
@@ -13788,7 +13788,7 @@
       "id": 6502,
       "vino": "set carton + 4 accesorios (3)",
       "bodega": "accesorios",
-      "precio": 16700,
+      "precio": 19000,
       "stock": 0,
       "barcode": ""
     },
@@ -13853,7 +13853,7 @@
       "vino": "Bolsas Friselina manija 40x45",
       "bodega": "bolsas",
       "precio": 1100,
-      "stock": -5,
+      "stock": -6,
       "barcode": ""
     },
     {
@@ -14020,8 +14020,8 @@
       "id": 6517,
       "vino": "Motomandado",
       "bodega": "servicios",
-      "precio": 3000,
-      "stock": -12,
+      "precio": 3500,
+      "stock": -13,
       "barcode": "31"
     },
     {
@@ -14078,5 +14078,5 @@
       "vendidos": 23
     }
   ],
-  "lastUpdate": "2026-12-23T12:22:50.095Z"
+  "lastUpdate": "2026-12-23T15:10:41.593Z"
 }
