@@ -645,7 +645,7 @@
       "vino": "Etchart Privado  Torrontes",
       "bodega": "ALLIED DOMECQ S.A",
       "precio": 6050,
-      "stock": 30,
+      "stock": 29,
       "barcode": "7790093132728"
     },
     {
@@ -2949,7 +2949,7 @@
       "vino": "Viña de Caroya Amabile x750",
       "bodega": "BODEGA LA CAROYENSE",
       "precio": 4600,
-      "stock": 19,
+      "stock": 18,
       "barcode": "7798089430124"
     },
     {
@@ -3101,7 +3101,7 @@
       "vino": "Nazareno Malbec",
       "bodega": "BODEGA NAZARENO",
       "precio": 10250,
-      "stock": 0,
+      "stock": -2,
       "barcode": "7798187710012"
     },
     {
@@ -3413,7 +3413,7 @@
       "vino": "Rutini Cabernet / Malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 19300,
-      "stock": 66,
+      "stock": 62,
       "barcode": "7790577001663"
     },
     {
@@ -3453,7 +3453,7 @@
       "vino": "Rutini chardonay",
       "bodega": "BODEGA RUTINI",
       "precio": 28100,
-      "stock": 12,
+      "stock": 10,
       "barcode": ""
     },
     {
@@ -3837,7 +3837,7 @@
       "vino": "Salentein Brut Nature",
       "bodega": "BODEGA SALENTEIN",
       "precio": 15100,
-      "stock": 47,
+      "stock": 43,
       "barcode": "7798074864910"
     },
     {
@@ -4749,7 +4749,7 @@
       "vino": "Hormiga Negra",
       "bodega": "Baudron",
       "precio": 4100,
-      "stock": -32,
+      "stock": -34,
       "barcode": "7798001610368"
     },
     {
@@ -4845,7 +4845,7 @@
       "vino": "Ruca Malen Reserva  - cabernet",
       "bodega": "Bodega  Ruca Malen",
       "precio": 14300,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7798090851420"
     },
     {
@@ -5125,7 +5125,7 @@
       "vino": "Escorihuela gascon - malbec",
       "bodega": "Bodega Escorihuela",
       "precio": 11760,
-      "stock": -6,
+      "stock": -7,
       "barcode": "7790415129122"
     },
     {
@@ -5165,7 +5165,7 @@
       "vino": "Gascon Roble Reserva  - malbec",
       "bodega": "Bodega Escorihuela",
       "precio": 8850,
-      "stock": -9,
+      "stock": -10,
       "barcode": "7790415128729"
     },
     {
@@ -5549,7 +5549,7 @@
       "vino": "Las Perdices Reseva - blanc",
       "bodega": "Bodega Las Perdices",
       "precio": 13800,
-      "stock": 19,
+      "stock": 17,
       "barcode": "7798123970425"
     },
     {
@@ -5637,7 +5637,7 @@
       "vino": "Las perdices PARTRIDGE  Malbec",
       "bodega": "Bodega Las Perdices",
       "precio": 6000,
-      "stock": 28,
+      "stock": 27,
       "barcode": "7798123971309"
     },
     {
@@ -6413,7 +6413,7 @@
       "vino": "DV Cabernet Malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 19300,
-      "stock": 64,
+      "stock": 62,
       "barcode": "7794450090492"
     },
     {
@@ -6429,7 +6429,7 @@
       "vino": "DV Malbec Malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 22600,
-      "stock": 46,
+      "stock": 44,
       "barcode": "7794450090096"
     },
     {
@@ -6549,7 +6549,7 @@
       "vino": "Nicasia malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 10600,
-      "stock": -10,
+      "stock": -12,
       "barcode": "7794450000149"
     },
     {
@@ -6725,7 +6725,7 @@
       "vino": "Gancia S/Alc 6x473",
       "bodega": "CEO",
       "precio": 2250,
-      "stock": -29,
+      "stock": -35,
       "barcode": "7790950147926"
     },
     {
@@ -6965,7 +6965,7 @@
       "vino": "Coca Cola Retornable",
       "bodega": "COCA COLA",
       "precio": 4450,
-      "stock": 32,
+      "stock": 30,
       "barcode": "7790895000218"
     },
     {
@@ -7533,7 +7533,7 @@
       "vino": "Corona x 330",
       "bodega": "Cervezas Nacionales latas",
       "precio": 4100,
-      "stock": -19,
+      "stock": -31,
       "barcode": "7792798003709"
     },
     {
@@ -7797,7 +7797,7 @@
       "vino": "Schneider Pomelo",
       "bodega": "Cervezas Nacionales latas",
       "precio": 2500,
-      "stock": -3,
+      "stock": -5,
       "barcode": "7793147574352"
     },
     {
@@ -11493,7 +11493,7 @@
       "vino": "Emilia dulce blanco dulce",
       "bodega": "Nieto Senetiner",
       "precio": 7300,
-      "stock": 59,
+      "stock": 58,
       "barcode": "7790070760777"
     },
     {
@@ -12021,7 +12021,7 @@
       "vino": "Sidra 1888 x 750",
       "bodega": "SIDRAS",
       "precio": 10550,
-      "stock": -12,
+      "stock": -18,
       "barcode": "7790119002370"
     },
     {
@@ -12573,7 +12573,7 @@
       "vino": "Doña Paula  - Malbec",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8400,
-      "stock": 53,
+      "stock": 52,
       "barcode": "7798090160065"
     },
     {
@@ -14076,15 +14076,15 @@
       "vino": "Nicasia malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 10600,
-      "vendidos": 24
+      "vendidos": 26
     },
     {
       "id": 5262,
       "vino": "Viña de Caroya Amabile x750",
       "bodega": "BODEGA LA CAROYENSE",
       "precio": 4600,
-      "vendidos": 24
+      "vendidos": 25
     }
   ],
-  "lastUpdate": "2026-12-24T12:57:15.107Z"
+  "lastUpdate": "2026-12-24T15:08:37.031Z"
 }
