@@ -1045,7 +1045,7 @@
       "vino": "Agua Bidon Fresh",
       "bodega": "BAGGIO",
       "precio": 2850,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7790036975566"
     },
     {
@@ -4140,7 +4140,7 @@
       "id": 5377,
       "vino": "Fond de Cave Reserva - malbec",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 12850,
+      "precio": 12900,
       "stock": 10,
       "barcode": "7790240128673"
     },
@@ -4148,7 +4148,7 @@
       "id": 5378,
       "vino": "Fond de Cave Reserva caber franc",
       "bodega": "BODEGA TRAPICHE",
-      "precio": 12850,
+      "precio": 12900,
       "stock": 12,
       "barcode": "7790240041170"
     },
@@ -5645,7 +5645,7 @@
       "vino": "Las perdices PARTRIDGE  Malbec",
       "bodega": "Bodega Las Perdices",
       "precio": 6000,
-      "stock": 27,
+      "stock": 26,
       "barcode": "7798123971309"
     },
     {
@@ -5661,7 +5661,7 @@
       "vino": "Las perdices PARTRIDGE red blend",
       "bodega": "Bodega Las Perdices",
       "precio": 6000,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7798123972115"
     },
     {
@@ -7365,7 +7365,7 @@
       "vino": "Kaiserdon x 1 lt Hefe",
       "bodega": "Cervezas Importadas latas",
       "precio": 17500,
-      "stock": -3,
+      "stock": -4,
       "barcode": "4004591037366"
     },
     {
@@ -7932,7 +7932,7 @@
       "id": 5739,
       "vino": "Colon Blanco dulce",
       "bodega": "Colon",
-      "precio": 7700,
+      "precio": 8200,
       "stock": 21,
       "barcode": "7790168903895"
     },
@@ -7948,7 +7948,7 @@
       "id": 6599,
       "vino": "Colon Durazno",
       "bodega": "Colon",
-      "precio": 7700,
+      "precio": 8200,
       "stock": 23,
       "barcode": "7790168904649"
     },
@@ -7964,7 +7964,7 @@
       "id": 6598,
       "vino": "Colon Frutos Rojos",
       "bodega": "Colon",
-      "precio": 7700,
+      "precio": 8200,
       "stock": 6,
       "barcode": "7790168904663"
     },
@@ -7972,7 +7972,7 @@
       "id": 6673,
       "vino": "Colon Naranja Dce",
       "bodega": "Colon",
-      "precio": 7700,
+      "precio": 8200,
       "stock": 2,
       "barcode": "7790168904687"
     },
@@ -7980,7 +7980,7 @@
       "id": 5740,
       "vino": "Colon Tto Dce",
       "bodega": "Colon",
-      "precio": 7700,
+      "precio": 8200,
       "stock": 4,
       "barcode": "7790168904328"
     },
@@ -8125,7 +8125,7 @@
       "vino": "DAMAJUNA duret roble lacrado malbec",
       "bodega": "Crotta",
       "precio": 16000,
-      "stock": -69,
+      "stock": -70,
       "barcode": "1148547501013"
     },
     {
@@ -10205,7 +10205,7 @@
       "vino": "Finca Gabriel dulce blanco",
       "bodega": "JORGE RUBIO",
       "precio": 6600,
-      "stock": -28,
+      "stock": -29,
       "barcode": "7798112631306"
     },
     {
@@ -14094,5 +14094,5 @@
       "vendidos": 24
     }
   ],
-  "lastUpdate": "2026-12-28T13:38:40.920Z"
+  "lastUpdate": "2026-12-28T15:03:50.914Z"
 }
