@@ -8444,7 +8444,7 @@
       "id": 5809,
       "vino": "Schofferhofer estuche c/ vaso",
       "bodega": "ESTUCHES",
-      "precio": 36000,
+      "precio": 40000,
       "stock": -4,
       "barcode": "4053400942520"
     },
@@ -13889,6 +13889,14 @@
       "barcode": "8412598007767"
     },
     {
+      "id": 6781,
+      "vino": "Schofferhofer estuche vaso + 4 latas",
+      "bodega": "cervezas",
+      "precio": 40000,
+      "stock": 0,
+      "barcode": "4053400375380"
+    },
+    {
       "id": 6769,
       "vino": "Amstel Lager x 1lt",
       "bodega": "cervezas ",
@@ -14102,5 +14110,5 @@
       "vendidos": 24
     }
   ],
-  "lastUpdate": "2026-12-30T15:12:43.848Z"
+  "lastUpdate": "2026-12-30T15:57:18.246Z"
 }
