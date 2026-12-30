@@ -284,7 +284,7 @@
       "id": 6610,
       "vino": "Promo terrier + Paso de los toros",
       "bodega": "Promos",
-      "precio": 15000,
+      "precio": 16000,
       "stock": 0,
       "barcode": ""
     },
@@ -749,7 +749,7 @@
       "vino": "Campari",
       "bodega": "APERITIVOS",
       "precio": 15000,
-      "stock": -5,
+      "stock": -6,
       "barcode": "7891136052000"
     },
     {
@@ -821,7 +821,7 @@
       "vino": "Gancia x 1lt",
       "bodega": "APERITIVOS",
       "precio": 8800,
-      "stock": -13,
+      "stock": -14,
       "barcode": "7790950000160"
     },
     {
@@ -1045,7 +1045,7 @@
       "vino": "Agua Bidon Fresh",
       "bodega": "BAGGIO",
       "precio": 2850,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7790036975566"
     },
     {
@@ -1061,7 +1061,7 @@
       "vino": "Agua Saborizada  x600 naranja",
       "bodega": "BAGGIO",
       "precio": 1100,
-      "stock": 0,
+      "stock": -48,
       "barcode": ""
     },
     {
@@ -1077,7 +1077,7 @@
       "vino": "Agua Saborizada x1,5 limone",
       "bodega": "BAGGIO",
       "precio": 1600,
-      "stock": -33,
+      "stock": -36,
       "barcode": "7790036008974"
     },
     {
@@ -1101,7 +1101,7 @@
       "vino": "Agua Saborizada x1,5 mix frutal",
       "bodega": "BAGGIO",
       "precio": 1600,
-      "stock": 5,
+      "stock": 4,
       "barcode": "7790036001678"
     },
     {
@@ -1221,7 +1221,7 @@
       "vino": "Pronto baggio naranja",
       "bodega": "BAGGIO",
       "precio": 2200,
-      "stock": 14,
+      "stock": 12,
       "barcode": "7790036000329"
     },
     {
@@ -1237,7 +1237,7 @@
       "vino": "Soda Fresh 2,25",
       "bodega": "BAGGIO",
       "precio": 1250,
-      "stock": -58,
+      "stock": -60,
       "barcode": "7790036975481"
     },
     {
@@ -1253,14 +1253,14 @@
       "vino": "baggio pronto 1,5",
       "bodega": "BAGGIO",
       "precio": 2750,
-      "stock": -2,
+      "stock": -4,
       "barcode": "7790036002606"
     },
     {
       "id": 5090,
       "vino": "Absolut Vodka",
       "bodega": "BEBIDAS FUERTES",
-      "precio": 28400,
+      "precio": 30400,
       "stock": -1,
       "barcode": "7312040017010"
     },
@@ -1389,7 +1389,7 @@
       "vino": "Gin Gordon´s Rosado",
       "bodega": "BEBIDAS FUERTES",
       "precio": 17250,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7791250003325"
     },
     {
@@ -1692,7 +1692,7 @@
       "id": 5142,
       "vino": "Ron Jamaica/Castillo",
       "bodega": "BEBIDAS FUERTES",
-      "precio": 9900,
+      "precio": 11100,
       "stock": 0,
       "barcode": ""
     },
@@ -1789,7 +1789,7 @@
       "vino": "Vodka Varsovia",
       "bodega": "BEBIDAS FUERTES",
       "precio": 6200,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7798159948344"
     },
     {
@@ -2373,7 +2373,7 @@
       "vino": "Chandon demisec espumante",
       "bodega": "BODEGA CHANDON",
       "precio": 20700,
-      "stock": -6,
+      "stock": -8,
       "barcode": "7790975198637"
     },
     {
@@ -2677,7 +2677,7 @@
       "vino": "Deseado Rose espumante dulce",
       "bodega": "BODEGA FLIA SCHROEDER",
       "precio": 10500,
-      "stock": -24,
+      "stock": -25,
       "barcode": "7798116191486"
     },
     {
@@ -3061,7 +3061,7 @@
       "vino": "Vasco Viejo",
       "bodega": "BODEGA LOPEZ",
       "precio": 3900,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7790336020720"
     },
     {
@@ -3332,7 +3332,7 @@
       "id": 5873,
       "vino": "Bodega Privada Exta  Brut  espumante",
       "bodega": "BODEGA RPB.S.A",
-      "precio": 9980,
+      "precio": 10000,
       "stock": -6,
       "barcode": "7790036004921"
     },
@@ -3453,7 +3453,7 @@
       "vino": "Rutini chardonay",
       "bodega": "BODEGA RUTINI",
       "precio": 28100,
-      "stock": 10,
+      "stock": 9,
       "barcode": ""
     },
     {
@@ -3517,7 +3517,7 @@
       "vino": "Trumpeter Reserva  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 13800,
-      "stock": 16,
+      "stock": 15,
       "barcode": "7790577041553"
     },
     {
@@ -3701,7 +3701,7 @@
       "vino": "Killka Sauv.Blanc",
       "bodega": "BODEGA SALENTEIN",
       "precio": 8050,
-      "stock": 15,
+      "stock": 14,
       "barcode": "7798074862756"
     },
     {
@@ -3837,7 +3837,7 @@
       "vino": "Salentein Brut Nature",
       "bodega": "BODEGA SALENTEIN",
       "precio": 15100,
-      "stock": 39,
+      "stock": 38,
       "barcode": "7798074864910"
     },
     {
@@ -4493,7 +4493,7 @@
       "vino": "Santa Julia Chenin Dulce",
       "bodega": "BODEGA ZUCCARDI",
       "precio": 6700,
-      "stock": 63,
+      "stock": 61,
       "barcode": "7791728247091"
     },
     {
@@ -4845,7 +4845,7 @@
       "vino": "Ruca Malen  - malbec",
       "bodega": "Bodega  Ruca Malen",
       "precio": 9000,
-      "stock": -3,
+      "stock": -4,
       "barcode": "7790070651068"
     },
     {
@@ -5453,7 +5453,7 @@
       "vino": "Las Perdices  - Malbec",
       "bodega": "Bodega Las Perdices",
       "precio": 9050,
-      "stock": 35,
+      "stock": 34,
       "barcode": "7798123970098"
     },
     {
@@ -5581,7 +5581,7 @@
       "vino": "Las Perdices Reseva - malbec",
       "bodega": "Bodega Las Perdices",
       "precio": 13800,
-      "stock": 19,
+      "stock": 17,
       "barcode": "7798123970296"
     },
     {
@@ -5629,7 +5629,7 @@
       "vino": "Las Perdices sweet Espumante",
       "bodega": "Bodega Las Perdices",
       "precio": 10000,
-      "stock": 15,
+      "stock": 11,
       "barcode": "7798123970449"
     },
     {
@@ -5645,7 +5645,7 @@
       "vino": "Las perdices PARTRIDGE  Malbec",
       "bodega": "Bodega Las Perdices",
       "precio": 6000,
-      "stock": 26,
+      "stock": 25,
       "barcode": "7798123971309"
     },
     {
@@ -6437,7 +6437,7 @@
       "vino": "DV Malbec Malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 22600,
-      "stock": 43,
+      "stock": 42,
       "barcode": "7794450090096"
     },
     {
@@ -6557,7 +6557,7 @@
       "vino": "Nicasia malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 10600,
-      "stock": -12,
+      "stock": -14,
       "barcode": "7794450000149"
     },
     {
@@ -6733,7 +6733,7 @@
       "vino": "Gancia S/Alc 6x473",
       "bodega": "CEO",
       "precio": 2250,
-      "stock": -41,
+      "stock": -48,
       "barcode": "7790950147926"
     },
     {
@@ -6981,7 +6981,7 @@
       "vino": "Coca Cola Retornable S/Az",
       "bodega": "COCA COLA",
       "precio": 4450,
-      "stock": -2,
+      "stock": -4,
       "barcode": "7790895067617"
     },
     {
@@ -7005,7 +7005,7 @@
       "vino": "Coca Cola vidrio",
       "bodega": "COCA COLA",
       "precio": 3300,
-      "stock": -26,
+      "stock": -27,
       "barcode": "7790895005374"
     },
     {
@@ -7013,7 +7013,7 @@
       "vino": "Coca Cola x500",
       "bodega": "COCA COLA",
       "precio": 2100,
-      "stock": -4,
+      "stock": -5,
       "barcode": "7790895000782"
     },
     {
@@ -7045,7 +7045,7 @@
       "vino": "Powerade x500 manzana",
       "bodega": "COCA COLA",
       "precio": 2700,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7790895640018"
     },
     {
@@ -7253,7 +7253,7 @@
       "vino": "caja carton decorada x6",
       "bodega": "Cajas y canastas para vino",
       "precio": 22000,
-      "stock": 0,
+      "stock": -1,
       "barcode": "39"
     },
     {
@@ -7797,7 +7797,7 @@
       "vino": "Santa fe 1L",
       "bodega": "Cervezas Nacionales latas",
       "precio": 4600,
-      "stock": -16,
+      "stock": -18,
       "barcode": "7793147573744"
     },
     {
@@ -8109,7 +8109,7 @@
       "vino": "DAMAJUANA Crotta x 5Lts Tinto",
       "bodega": "Crotta",
       "precio": 13100,
-      "stock": 21,
+      "stock": 20,
       "barcode": "7794068000012"
     },
     {
@@ -8157,7 +8157,7 @@
       "vino": "Mistela Crotta x 2lt",
       "bodega": "Crotta",
       "precio": 12400,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7794068000128"
     },
     {
@@ -8245,7 +8245,7 @@
       "vino": "Aceitunas - descarozadas",
       "bodega": "ENCURTIDOS VANOLI",
       "precio": 4050,
-      "stock": -4,
+      "stock": -5,
       "barcode": "7790127000276"
     },
     {
@@ -8285,7 +8285,7 @@
       "vino": "Pickles",
       "bodega": "ENCURTIDOS VANOLI",
       "precio": 3600,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7790127000016"
     },
     {
@@ -8501,7 +8501,7 @@
       "vino": "Copa vino x4 LUMINARC",
       "bodega": "ESTUCHES CON COPAS",
       "precio": 56000,
-      "stock": 0,
+      "stock": -1,
       "barcode": "26102909218"
     },
     {
@@ -8557,7 +8557,7 @@
       "vino": "Estuche x 2 copas barone de vino",
       "bodega": "ESTUCHES CON COPAS",
       "precio": 26000,
-      "stock": -2,
+      "stock": -3,
       "barcode": ""
     },
     {
@@ -8717,7 +8717,7 @@
       "vino": "El Espia Gran Malbec",
       "bodega": "Eduardo Vidal",
       "precio": 12700,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7790460415362"
     },
     {
@@ -9677,7 +9677,7 @@
       "vino": "Pandulce Fruticolor con fruta",
       "bodega": "Fruticolor",
       "precio": 2700,
-      "stock": -2,
+      "stock": -5,
       "barcode": "7791708001842"
     },
     {
@@ -9692,7 +9692,7 @@
       "id": 6048,
       "vino": "Speed x 250",
       "bodega": "GASEOSAS Y ENERGISANTES",
-      "precio": 1900,
+      "precio": 2000,
       "stock": -4,
       "barcode": "7798119220015"
     },
@@ -9700,7 +9700,7 @@
       "id": 6049,
       "vino": "Speed x 473",
       "bodega": "GASEOSAS Y ENERGISANTES",
-      "precio": 3200,
+      "precio": 3400,
       "stock": -1,
       "barcode": "7798119220183"
     },
@@ -9893,14 +9893,14 @@
       "vino": "Bombon full mani",
       "bodega": "Georgalos",
       "precio": 380,
-      "stock": -6,
+      "stock": -7,
       "barcode": "77969347"
     },
     {
       "id": 6575,
       "vino": "Chocolate Blanco x25g",
       "bodega": "Georgalos",
-      "precio": 750,
+      "precio": 1200,
       "stock": -3,
       "barcode": "7790380024217"
     },
@@ -9908,8 +9908,8 @@
       "id": 6574,
       "vino": "Chocolate x25g",
       "bodega": "Georgalos",
-      "precio": 750,
-      "stock": -2,
+      "precio": 1200,
+      "stock": -3,
       "barcode": "7790380024194"
     },
     {
@@ -9948,7 +9948,7 @@
       "id": 6634,
       "vino": "Full mani x150",
       "bodega": "Georgalos",
-      "precio": 3600,
+      "precio": 4300,
       "stock": -3,
       "barcode": "7790380025108"
     },
@@ -9956,15 +9956,15 @@
       "id": 6636,
       "vino": "Full mani x30",
       "bodega": "Georgalos",
-      "precio": 1050,
-      "stock": -10,
+      "precio": 1200,
+      "stock": -12,
       "barcode": "7790380025177"
     },
     {
       "id": 6633,
       "vino": "Full mani x500",
       "bodega": "Georgalos",
-      "precio": 12500,
+      "precio": 14500,
       "stock": 0,
       "barcode": "7790380025283"
     },
@@ -9972,7 +9972,7 @@
       "id": 6635,
       "vino": "Full mani x90",
       "bodega": "Georgalos",
-      "precio": 2260,
+      "precio": 2700,
       "stock": -1,
       "barcode": "7790380025085"
     },
@@ -9980,7 +9980,7 @@
       "id": 6586,
       "vino": "Mantecol cubanito",
       "bodega": "Georgalos",
-      "precio": 320,
+      "precio": 400,
       "stock": -2,
       "barcode": "7790380026433"
     },
@@ -9988,7 +9988,7 @@
       "id": 6573,
       "vino": "Mantecol marmolado",
       "bodega": "Georgalos",
-      "precio": 3250,
+      "precio": 3400,
       "stock": -2,
       "barcode": ""
     },
@@ -9996,7 +9996,7 @@
       "id": 6544,
       "vino": "Mantecol x111g",
       "bodega": "Georgalos",
-      "precio": 2350,
+      "precio": 2400,
       "stock": -4,
       "barcode": "7622201812652"
     },
@@ -10004,7 +10004,7 @@
       "id": 6541,
       "vino": "Mantecol x26g",
       "bodega": "Georgalos",
-      "precio": 920,
+      "precio": 1000,
       "stock": 0,
       "barcode": "7622201816384"
     },
@@ -10012,7 +10012,7 @@
       "id": 6542,
       "vino": "Mantecol x41g",
       "bodega": "Georgalos",
-      "precio": 1350,
+      "precio": 1400,
       "stock": -1,
       "barcode": "7622201816414"
     },
@@ -10029,7 +10029,7 @@
       "vino": "Pandulce Georgalos masa madre con frutas",
       "bodega": "Georgalos",
       "precio": 6200,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7790380039563"
     },
     {
@@ -10205,7 +10205,7 @@
       "vino": "Finca Gabriel dulce blanco",
       "bodega": "JORGE RUBIO",
       "precio": 6600,
-      "stock": -29,
+      "stock": -31,
       "barcode": "7798112631306"
     },
     {
@@ -10532,7 +10532,7 @@
       "id": 6139,
       "vino": "Petaca Doble - V",
       "bodega": "LICORES",
-      "precio": 2600,
+      "precio": 2800,
       "stock": -1,
       "barcode": "7791560000366"
     },
@@ -10548,7 +10548,7 @@
       "id": 6143,
       "vino": "Petaca Whisky Blenders",
       "bodega": "LICORES",
-      "precio": 3450,
+      "precio": 3600,
       "stock": 0,
       "barcode": "7792410532174"
     },
@@ -10701,7 +10701,7 @@
       "vino": "Luigi Bosca Brut Nature espumante",
       "bodega": "LUIGGI BOSCA",
       "precio": 27000,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7791203001453"
     },
     {
@@ -11301,7 +11301,7 @@
       "vino": "Benjamin Nieto  - malbec",
       "bodega": "Nieto Senetiner",
       "precio": 5500,
-      "stock": -21,
+      "stock": -22,
       "barcode": "7790070760579"
     },
     {
@@ -11325,7 +11325,7 @@
       "vino": "Benjamin Nieto x 375",
       "bodega": "Nieto Senetiner",
       "precio": 3600,
-      "stock": -9,
+      "stock": -19,
       "barcode": "7793440703800"
     },
     {
@@ -11445,7 +11445,7 @@
       "vino": "Emilia  - chardonay",
       "bodega": "Nieto Senetiner",
       "precio": 7300,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7790070778109"
     },
     {
@@ -11804,7 +11804,7 @@
       "id": 6251,
       "vino": "Si Diet x 600cc",
       "bodega": "PRODUCTOS ALMACEN",
-      "precio": 3000,
+      "precio": 3100,
       "stock": -3,
       "barcode": "7790036020235"
     },
@@ -11828,7 +11828,7 @@
       "id": 6260,
       "vino": "Frutilla enteras x 850 Gr",
       "bodega": "PULPAS",
-      "precio": 6550,
+      "precio": 6900,
       "stock": -1,
       "barcode": "7795933000519"
     },
@@ -11924,7 +11924,7 @@
       "id": 6038,
       "vino": "Paso de los toros pomelo",
       "bodega": "RAVSA",
-      "precio": 3950,
+      "precio": 4200,
       "stock": -7,
       "barcode": "7791813421382"
     },
@@ -11932,7 +11932,7 @@
       "id": 6039,
       "vino": "Paso de los toros pomelo S/Az",
       "bodega": "RAVSA",
-      "precio": 3850,
+      "precio": 4200,
       "stock": -2,
       "barcode": "7791813080039"
     },
@@ -11940,7 +11940,7 @@
       "id": 6040,
       "vino": "Paso de los toros tonica",
       "bodega": "RAVSA",
-      "precio": 3950,
+      "precio": 4200,
       "stock": -11,
       "barcode": "7791813421368"
     },
@@ -11957,7 +11957,7 @@
       "vino": "ruleta x4 estuche",
       "bodega": "RULETA RUSA",
       "precio": 20500,
-      "stock": -2,
+      "stock": -3,
       "barcode": ""
     },
     {
@@ -12021,7 +12021,7 @@
       "vino": "Sidra 1888 x 500",
       "bodega": "SIDRAS",
       "precio": 4070,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7790119002196"
     },
     {
@@ -12029,7 +12029,7 @@
       "vino": "Sidra 1888 x 750",
       "bodega": "SIDRAS",
       "precio": 10550,
-      "stock": -20,
+      "stock": -30,
       "barcode": "7790119002370"
     },
     {
@@ -12037,7 +12037,7 @@
       "vino": "Tunuyan",
       "bodega": "SIDRAS",
       "precio": 3100,
-      "stock": -18,
+      "stock": -19,
       "barcode": "7791305500014"
     },
     {
@@ -12045,7 +12045,7 @@
       "vino": "real etiqueta negra",
       "bodega": "SIDRAS",
       "precio": 5800,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7790119002509"
     },
     {
@@ -12581,7 +12581,7 @@
       "vino": "Doña Paula  - Malbec",
       "bodega": "VIÑA DOÑA PAULA",
       "precio": 8400,
-      "stock": 51,
+      "stock": 50,
       "barcode": "7798090160065"
     },
     {
@@ -12749,7 +12749,7 @@
       "vino": "Pandulce Venezia chip choco",
       "bodega": "Venezia",
       "precio": 3200,
-      "stock": -2,
+      "stock": -3,
       "barcode": "7791708717316"
     },
     {
@@ -12757,7 +12757,7 @@
       "vino": "Pandulce Venezia sin fruta",
       "bodega": "Venezia",
       "precio": 3200,
-      "stock": 2,
+      "stock": -1,
       "barcode": "7791708717323"
     },
     {
@@ -12821,7 +12821,7 @@
       "vino": "Indomable Robusto blend de malbec",
       "bodega": "Vicentin Family Wines",
       "precio": 12500,
-      "stock": -3,
+      "stock": -4,
       "barcode": "7790843001281"
     },
     {
@@ -12829,7 +12829,7 @@
       "vino": "Indomable blend de malbec",
       "bodega": "Vicentin Family Wines",
       "precio": 12500,
-      "stock": 41,
+      "stock": 40,
       "barcode": "7798127632077"
     },
     {
@@ -12965,7 +12965,7 @@
       "vino": "Sottano  - malbec",
       "bodega": "Vicentin Family Wines",
       "precio": 8800,
-      "stock": 47,
+      "stock": 46,
       "barcode": "7798127630011"
     },
     {
@@ -13085,7 +13085,7 @@
       "vino": "The Trouble Makers greta blanco",
       "bodega": "Vicentin Family Wines",
       "precio": 7400,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7798127631810"
     },
     {
@@ -13525,7 +13525,7 @@
       "vino": "Blenders x 1 lt",
       "bodega": "WHISKYS NACIONALES",
       "precio": 13600,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7792410532181"
     },
     {
@@ -13573,7 +13573,7 @@
       "vino": "Old Smugler",
       "bodega": "WHISKYS NACIONALES",
       "precio": 9850,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7798131200613"
     },
     {
@@ -14033,6 +14033,14 @@
       "barcode": "7791843023471"
     },
     {
+      "id": 6780,
+      "vino": "Gift Card",
+      "bodega": "regalos",
+      "precio": 100000,
+      "stock": -1,
+      "barcode": ""
+    },
+    {
       "id": 6517,
       "vino": "Motomandado",
       "bodega": "servicios",
@@ -14063,7 +14071,7 @@
       "vino": "Trumpeter  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 10700,
-      "vendidos": 45
+      "vendidos": 43
     },
     {
       "id": 6625,
@@ -14084,7 +14092,7 @@
       "vino": "Nicasia malbec",
       "bodega": "CATENA ZAPATA",
       "precio": 10600,
-      "vendidos": 25
+      "vendidos": 26
     },
     {
       "id": 6224,
@@ -14094,5 +14102,5 @@
       "vendidos": 24
     }
   ],
-  "lastUpdate": "2026-12-28T15:03:50.914Z"
+  "lastUpdate": "2026-12-30T15:12:43.848Z"
 }
