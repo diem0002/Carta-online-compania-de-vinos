@@ -8444,7 +8444,7 @@
       "id": 5809,
       "vino": "Schofferhofer estuche c/ vaso",
       "bodega": "ESTUCHES",
-      "precio": 40000,
+      "precio": 42000,
       "stock": -4,
       "barcode": "4053400942520"
     },
@@ -13892,7 +13892,7 @@
       "id": 6781,
       "vino": "Schofferhofer estuche vaso + 4 latas",
       "bodega": "cervezas",
-      "precio": 40000,
+      "precio": 42000,
       "stock": 0,
       "barcode": "4053400375380"
     },
@@ -14110,5 +14110,5 @@
       "vendidos": 24
     }
   ],
-  "lastUpdate": "2026-12-30T15:57:18.246Z"
+  "lastUpdate": "2026-12-30T15:58:04.801Z"
 }
