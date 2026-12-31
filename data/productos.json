@@ -866,7 +866,7 @@
     },
     {
       "id": 6680,
-      "vino": "Pompero Blanco",
+      "vino": "Pombero Blanco",
       "bodega": "APERITIVOS",
       "precio": 14000,
       "stock": 0,
@@ -874,7 +874,7 @@
     },
     {
       "id": 6679,
-      "vino": "Pompero Rojo",
+      "vino": "Pombero Rojo",
       "bodega": "APERITIVOS",
       "precio": 14000,
       "stock": -1,
@@ -2173,7 +2173,7 @@
       "vino": "Esperado Syrah/ Malbec",
       "bodega": "BODEGA CALLIA",
       "precio": 5500,
-      "stock": 42,
+      "stock": 36,
       "barcode": "7798108834377"
     },
     {
@@ -2677,7 +2677,7 @@
       "vino": "Deseado Rose espumante dulce",
       "bodega": "BODEGA FLIA SCHROEDER",
       "precio": 10500,
-      "stock": -25,
+      "stock": -28,
       "barcode": "7798116191486"
     },
     {
@@ -2869,7 +2869,7 @@
       "vino": "Intimo Trivarietal Cab/Malb/Merlot",
       "bodega": "BODEGA H.CANALE",
       "precio": 8500,
-      "stock": -10,
+      "stock": -13,
       "barcode": "7790805131223"
     },
     {
@@ -2949,7 +2949,7 @@
       "vino": "Viña de Caroya Amabile x750",
       "bodega": "BODEGA LA CAROYENSE",
       "precio": 4600,
-      "stock": 18,
+      "stock": 17,
       "barcode": "7798089430124"
     },
     {
@@ -3045,7 +3045,7 @@
       "vino": "Rocky - malbec",
       "bodega": "BODEGA LOLA MONTES",
       "precio": 5300,
-      "stock": 0,
+      "stock": -6,
       "barcode": "7790415131231"
     },
     {
@@ -3413,7 +3413,7 @@
       "vino": "Rutini Cabernet / Malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 19300,
-      "stock": 62,
+      "stock": 61,
       "barcode": "7790577001663"
     },
     {
@@ -3517,7 +3517,7 @@
       "vino": "Trumpeter Reserva  - malbec",
       "bodega": "BODEGA RUTINI",
       "precio": 13800,
-      "stock": 15,
+      "stock": 14,
       "barcode": "7790577041553"
     },
     {
@@ -3789,7 +3789,7 @@
       "vino": "Salentein  - cabernet",
       "bodega": "BODEGA SALENTEIN",
       "precio": 12300,
-      "stock": 34,
+      "stock": 33,
       "barcode": "7798074860349"
     },
     {
@@ -3853,7 +3853,7 @@
       "vino": "Salentein Extra brut espumante",
       "bodega": "BODEGA SALENTEIN",
       "precio": 13800,
-      "stock": 32,
+      "stock": 31,
       "barcode": "7798074864972"
     },
     {
@@ -4741,7 +4741,7 @@
       "vino": "Branca x 750",
       "bodega": "BRANCA",
       "precio": 20700,
-      "stock": -44,
+      "stock": -45,
       "barcode": "7790290101602"
     },
     {
@@ -4900,15 +4900,15 @@
       "id": 5456,
       "vino": "Tucumen  reseva Cab franc",
       "bodega": "Bodega Budeguer",
-      "precio": 8200,
-      "stock": 28,
-      "barcode": ""
+      "precio": 10200,
+      "stock": 27,
+      "barcode": "7798080492503"
     },
     {
       "id": 5457,
       "vino": "Tucumen  reseva Petit verdot",
       "bodega": "Bodega Budeguer",
-      "precio": 8200,
+      "precio": 10200,
       "stock": 33,
       "barcode": "7798080491803"
     },
@@ -4916,7 +4916,7 @@
       "id": 5458,
       "vino": "Tucumen  reseva cabenet",
       "bodega": "Bodega Budeguer",
-      "precio": 8200,
+      "precio": 10200,
       "stock": 34,
       "barcode": "7798080490417"
     },
@@ -4924,7 +4924,7 @@
       "id": 5459,
       "vino": "Tucumen malbec",
       "bodega": "Bodega Budeguer",
-      "precio": 6000,
+      "precio": 8000,
       "stock": 32,
       "barcode": "7798080490363"
     },
@@ -4932,7 +4932,7 @@
       "id": 5460,
       "vino": "Tucumen reserva malbec",
       "bodega": "Bodega Budeguer",
-      "precio": 8200,
+      "precio": 10200,
       "stock": 28,
       "barcode": "7798080490400"
     },
@@ -5629,7 +5629,7 @@
       "vino": "Las Perdices sweet Espumante",
       "bodega": "Bodega Las Perdices",
       "precio": 10000,
-      "stock": 11,
+      "stock": 10,
       "barcode": "7798123970449"
     },
     {
@@ -6949,7 +6949,7 @@
       "vino": "Coca Cola 1,5",
       "bodega": "COCA COLA",
       "precio": 5050,
-      "stock": -79,
+      "stock": -81,
       "barcode": "7790895000430"
     },
     {
@@ -7869,7 +7869,7 @@
       "vino": "StellaSin Alcohol x473",
       "bodega": "Cervezas Nacionales latas",
       "precio": 2800,
-      "stock": -3,
+      "stock": -6,
       "barcode": "7792798013487"
     },
     {
@@ -7973,7 +7973,7 @@
       "vino": "Colon Frutos Rojos",
       "bodega": "Colon",
       "precio": 8200,
-      "stock": 6,
+      "stock": 5,
       "barcode": "7790168904663"
     },
     {
@@ -9141,7 +9141,7 @@
       "vino": "Alma Mora Select Reserva  malbec",
       "bodega": "FINCA LAS MORAS",
       "precio": 8700,
-      "stock": 20,
+      "stock": 18,
       "barcode": "7791540044106"
     },
     {
@@ -10013,7 +10013,7 @@
       "vino": "Mantecol x41g",
       "bodega": "Georgalos",
       "precio": 1400,
-      "stock": -1,
+      "stock": -2,
       "barcode": "7622201816414"
     },
     {
@@ -10205,7 +10205,7 @@
       "vino": "Finca Gabriel dulce blanco",
       "bodega": "JORGE RUBIO",
       "precio": 6600,
-      "stock": -31,
+      "stock": -32,
       "barcode": "7798112631306"
     },
     {
@@ -10965,7 +10965,7 @@
       "vino": "Cordero extra brut  espumante",
       "bodega": "Mosquita muerta",
       "precio": 8500,
-      "stock": -7,
+      "stock": -13,
       "barcode": "7798353195056"
     },
     {
@@ -12941,7 +12941,7 @@
       "vino": "Sin reglas",
       "bodega": "Vicentin Family Wines",
       "precio": 13500,
-      "stock": 0,
+      "stock": -1,
       "barcode": "7798127631681"
     },
     {
@@ -14110,5 +14110,5 @@
       "vendidos": 26
     }
   ],
-  "lastUpdate": "2026-12-31T13:31:56.034Z"
+  "lastUpdate": "2026-12-31T14:27:36.992Z"
 }
